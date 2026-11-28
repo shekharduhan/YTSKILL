@@ -934,3 +934,20 @@ E38 streams: video starts 0.000s lasts 433.52s | audio starts 0.000s lasts 433.6
 E38: 58 pieces checked in the video file, 0 out of sync
 17:56 done E38
 17:56 building E39
+E39 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep39.mp4 430.8s narration, 49 shots, video 430.7s
+wrote brand/out/thumbnails/ep39-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E39: 0 of 57 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E39 voice: 57 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.6/+1.6 dB, speed spread 0.77-1.21x, clipped samples 0
+  no problems found
+--- verify_video.py
+E39: 49 pictures, 0 mismatches; video 430.74s, narration 430.79s
+--- sync_check.py
+E39 streams: video starts 0.000s lasts 430.64s | audio starts 0.000s lasts 430.74s -> MISMATCH
+E39: 57 pieces checked in the video file, 0 out of sync
+18:19 done E39
+18:19 building E40
