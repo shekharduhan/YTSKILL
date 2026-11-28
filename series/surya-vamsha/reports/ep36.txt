@@ -1,0 +1,15 @@
+E36 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep36.mp4 410.6s narration, 47 shots, video 410.6s
+wrote brand/out/thumbnails/ep36-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E36: 0 of 53 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E36 voice: 53 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.1/+1.2 dB, speed spread 0.81-1.21x, clipped samples 0
+  no problems found
+--- verify_video.py
+E36: 47 pictures, 0 mismatches; video 410.61s, narration 410.64s
+--- sync_check.py
+E36 streams: video starts 0.000s lasts 410.48s | audio starts 0.000s lasts 410.61s -> MISMATCH
+E36: 53 pieces checked in the video file, 0 out of sync
