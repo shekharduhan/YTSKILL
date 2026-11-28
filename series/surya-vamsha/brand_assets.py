@@ -130,9 +130,12 @@ def thumbnail(ep, image=None, cx=0.5, top=False, left=False):
             a = int(max(0, (700 - x) / 700) * 200)
             gd.line([(x, 0), (x, 420)], fill=(10, 2, 0, a))
         t.alpha_composite(grad.filter(ImageFilter.GaussianBlur(60)))
-        lines = [l.strip() + "।" for l in words.split("।") if l.strip()] or [words]
+        lines = [l.strip() + ("" if l.strip()[-1] in "?!" else "।") for l in words.split("।") if l.strip()] or [words]
         for i, l in enumerate(lines):
-            text(t, (60, 120 + i * 140), l, 120, anchor="lm", stroke=6)
+            size = 120                      # shrink a long line so it stays clear of the episode number
+            while size > 80 and font(size, True).getlength(l) + 6 * 2 > 1180 - 60:
+                size -= 4
+            text(t, (60, 120 + i * 140), l, size, anchor="lm", stroke=6)
     else:
         for y in range(720):                # darken the bottom (or top) for the words
             a = int(max(0, ((340 - y) if top else (y - 380)) / 340) * 210)
