@@ -1046,3 +1046,20 @@ E44 streams: video starts 0.000s lasts 433.08s | audio starts 0.000s lasts 433.1
 E44: 64 pieces checked in the video file, 0 out of sync
 20:12 done E44
 20:12 building E45
+E45 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep45.mp4 410.1s narration, 46 shots, video 410.0s
+wrote brand/out/thumbnails/ep45-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E45: 0 of 51 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E45 voice: 51 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.6 dB, speed spread 0.75-1.30x, clipped samples 0
+  no problems found
+--- verify_video.py
+E45: 46 pictures, 0 mismatches; video 410.03s, narration 410.07s
+--- sync_check.py
+E45 streams: video starts 0.000s lasts 409.92s | audio starts 0.000s lasts 410.03s -> MISMATCH
+E45: 51 pieces checked in the video file, 0 out of sync
+20:33 done E45
+20:33 building E46
