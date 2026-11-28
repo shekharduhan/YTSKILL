@@ -26,6 +26,7 @@ How it renders
   end of every spoken piece. assemble.py and the subtitles use the timing file, so pictures and
   captions stay in sync with the voice.
 """
+import urllib.error
 import glob, hashlib, json, os, re, subprocess, sys, tempfile, urllib.request
 import numpy as np
 
@@ -112,8 +113,12 @@ def tts(text, prev, nxt, take=0):
         f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_128",
         data=json.dumps(body).encode(),
         headers={"Content-Type": "application/json", "xi-api-key": KEY})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        data = r.read()
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            data = r.read()
+    except urllib.error.HTTPError as e:
+        print(f"   ElevenLabs refused ({e.code}): {e.read()[:400]!r}", flush=True)
+        raise
     os.makedirs(CACHE, exist_ok=True)
     open(path, "wb").write(data)
     return path

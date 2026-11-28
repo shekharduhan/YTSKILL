@@ -5424,3 +5424,65 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.13/urllib/request.py", line 613, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 401: Unauthorized
+=== restart Sat Nov 28 17:23:46 UTC 2026
+[1/59] रावण ने एक वानर की पूँछ में आग लगवाई।
+[2/59] उसे अपमानित करने के लिए। नगर में घुमाने के लिए।
+[3/59] और उस वानर ने… उसी आग से… सोने की लंका को… जला दिय
+[4/59] पिछले एपिसोड में… हनुमान ने समुद्र पार किया, और अश
+[5/59] आज… सुंदर कांड का दूसरा भाग। हनुमान… अब छिपे नहीं 
+[6/59] यह कथा… पूरी तरह वाल्मीकि से है।
+[7/59] सीता से विदा लेकर… हनुमान ने सोचा… "रावण की शक्ति 
+[8/59] और उन्होंने… अशोक वाटिका को उजाड़ना शुरू किया। पेड
+[9/59] पर एक पेड़ को… नहीं छुआ। जिसके नीचे सीता बैठी थीं।
+[10/59] सच्चा योद्धा विनाश में भी जानता है, कि किसे बचाना 
+[11/59] राक्षसों ने रावण को बताया। और रावण ने… एक के बाद ए
+[12/59] अस्सी हज़ार किंकर। प्रहस्त का पुत्र जंबुमाली। पाँच
+[13/59] और फिर रावण ने भेजा… अपने पुत्र अक्षयकुमार को।
+[14/59] और हनुमान ने… अक्षयकुमार को भी मार दिया।
+[15/59] तब रावण ने भेजा… अपने सबसे बलवान पुत्र को… इंद्रजी
+[16/59] और इंद्रजीत ने… हनुमान पर… ब्रह्मास्त्र चलाया।
+[17/59] और वाल्मीकि कहते हैं… हनुमान… उस अस्त्र को तोड़ सक
+[18/59] पर हनुमान ने सोचा… "ब्रह्मा का सम्मान करना चाहिए। 
+[19/59] और हनुमान ने… जान-बूझकर… स्वयं को बँधने दिया।
+[20/59] कभी-कभी झुकना हार नहीं… वह सही द्वार तक पहुँचने का
+[21/59] हनुमान को… रावण के दरबार में लाया गया।
+[22/59] और वाल्मीकि कहते हैं… हनुमान ने रावण को देखा… और ए
+[23/59] "कितना तेजस्वी। कितना रूपवान। कितना बलवान। यदि इसम
+[24/59] सोचिए… हनुमान अपने शत्रु में भी… उसके गुण देख रहे 
+[25/59] रावण के मंत्री ने पूछा… "तुम कौन हो? किसने भेजा?"
+[26/59] और हनुमान ने कहा… "मैं राम का दूत हूँ। सुग्रीव का 
+[27/59] "रावण… तुमने एक ऐसी स्त्री का हरण किया है… जो तुम्
+[28/59] रावण… क्रोध से भर गया। "इस वानर को मार डालो!"
+[29/59] और तब… दरबार में… एक व्यक्ति उठा। रावण का छोटा भाई
+[30/59] विभीषण ने कहा… "भैया… दूत को मारना… धर्म के विरुद्
+[31/59] रावण ने सोचा… और कहा… "ठीक है। वानरों को अपनी पूँछ
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/produce.py", line 68, in <module>
+    {"audio": audio, "images": images, "build": build}[step](eps)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/produce.py", line 33, in audio
+    t = er.render(md, os.path.join(HERE, "audio", f"ep{ep:02d}.mp3"))
+  File "/home/user/YTSKILL/series/surya-vamsha/eleven_render.py", line 204, in render
+    a = tidy(decode(choose(val, prev, nxt, takes, qa)))
+                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/eleven_render.py", line 176, in choose
+    p = tts(text, prev, nxt, take)
+  File "/home/user/YTSKILL/series/surya-vamsha/eleven_render.py", line 115, in tts
+    with urllib.request.urlopen(req, timeout=180) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: Unauthorized
