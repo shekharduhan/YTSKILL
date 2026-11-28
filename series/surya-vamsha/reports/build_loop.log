@@ -865,3 +865,20 @@ E34 streams: video starts 0.000s lasts 399.48s | audio starts 0.000s lasts 399.6
 E34: 56 pieces checked in the video file, 0 out of sync
 16:24 done E34
 16:24 building E35
+E35 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep35.mp4 394.3s narration, 46 shots, video 394.3s
+wrote brand/out/thumbnails/ep35-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E35: 0 of 53 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E35 voice: 53 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.9 dB, speed spread 0.76-1.17x, clipped samples 0
+  no problems found
+--- verify_video.py
+E35: 46 pictures, 0 mismatches; video 394.28s, narration 394.32s
+--- sync_check.py
+E35 streams: video starts 0.000s lasts 394.20s | audio starts 0.000s lasts 394.28s -> OK
+E35: 53 pieces checked in the video file, 0 out of sync
+16:49 done E35
+16:49 building E36
