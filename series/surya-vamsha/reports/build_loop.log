@@ -916,3 +916,21 @@ E37 streams: video starts 0.000s lasts 430.64s | audio starts 0.000s lasts 430.6
 E37: 58 pieces checked in the video file, 0 out of sync
 17:34 done E37
 17:34 building E38
+E38 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep38.mp4 433.7s narration, 46 shots, video 433.7s
+wrote brand/out/thumbnails/ep38-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E38: 0 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E38 voice: 58 pieces, 0 failed the script check, longest silence 1.9s, loudness spread -2.6/+2.3 dB, speed spread 0.55-1.15x, clipped samples 0
+  ! 0:45.3 speed 0.55x the usual: आज… मुक्ति।
+  ! 5:40.7 silence of 1.9s
+--- verify_video.py
+E38: 46 pictures, 0 mismatches; video 433.67s, narration 433.71s
+--- sync_check.py
+E38 streams: video starts 0.000s lasts 433.52s | audio starts 0.000s lasts 433.67s -> MISMATCH
+E38: 58 pieces checked in the video file, 0 out of sync
+17:56 done E38
+17:56 building E39
