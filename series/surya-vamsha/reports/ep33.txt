@@ -1,0 +1,15 @@
+E33 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep33.mp4 432.4s narration, 47 shots, video 432.3s
+wrote brand/out/thumbnails/ep33-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E33: 0 of 59 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E33 voice: 59 pieces, 0 failed the script check, longest silence 1.7s, loudness spread -3.7/+2.4 dB, speed spread 0.74-1.29x, clipped samples 0
+  no problems found
+--- verify_video.py
+E33: 47 pictures, 0 mismatches; video 432.31s, narration 432.35s
+--- sync_check.py
+E33 streams: video starts 0.000s lasts 432.24s | audio starts 0.000s lasts 432.31s -> OK
+E33: 59 pieces checked in the video file, 0 out of sync
