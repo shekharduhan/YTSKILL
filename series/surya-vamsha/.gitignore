@@ -7,3 +7,4 @@ youtube-upload-*.zip
 reels/**/*.mp4
 reels/**/.*.ass
 reports/reels.log
+reels-zips/
