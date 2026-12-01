@@ -149,13 +149,34 @@ def render(ep, k, u, cues, et):
     return out
 
 
+def ep_tags(ep):
+    """Two hashtags naming this episode's story, in Hindi and English (from the titles)."""
+    eng = open(os.path.join(HERE, "episodes.psv"), encoding="utf-8").read().splitlines()[ep - 1].split("|")[2]
+    out = []
+    for t in (ep_title(ep), eng):
+        head = re.split(r"[:|]", t)[0]
+        tag = re.sub(r"[\s\-:,.'’!?|\"()]", "", head)
+        if 2 < len(tag) <= 25:
+            out.append("#" + tag)
+    return " ".join(out)
+
+
 def caption_text(ep, u, ep_title):
     first = u["lines"][0][2]
     t = nice_title(u["title"]) or ep_title
     return (f"{t} | सूर्यवंश कथा भाग {ep}\n{first}\n"
             f"Please follow the page for the next part 🙏\n"
             f"पूरी कथा YouTube पर: सूर्यवंश कथा — भाग {ep}\n"
-            f"#सूर्यवंश #रामायण #भागवत #ramayan #ikshvaku #sanatandharma #hindumythology #reels #shorts")
+            f"{ep_tags(ep)} #सूर्यवंश #सूर्यवंशकथा #रामायण #भागवत #ramayan #ikshvaku "
+            f"#sanatandharma #hindumythology #reels #shorts").replace("  ", " ")
+
+
+def write_captions(ep):
+    et = ep_title(ep)
+    units = plan(ep)
+    rows = [f"ep{ep:02d}-r{k:02d}.mp4  ({u['t1'] - u['t0']:.0f} s)\n{caption_text(ep, u, et)}\n"
+            for k, u in enumerate(units, 1)]
+    open(os.path.join(OUT, f"Ep{ep:02d}", "captions.txt"), "w", encoding="utf-8").write("\n".join(rows))
 
 
 def ep_title(ep):
@@ -172,6 +193,9 @@ if __name__ == "__main__":
             continue
         units = plan(ep)
         total += len(units)
+        if step == "captions":
+            write_captions(ep)
+            continue
         if step == "plan":
             print(f"E{ep:02d}: {len(units)} reels  " +
                   "  ".join(f"{u['t1'] - u['t0']:.0f}s" for u in units))
