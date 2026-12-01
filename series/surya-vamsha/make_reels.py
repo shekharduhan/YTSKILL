@@ -6,18 +6,20 @@
 How a reel is cut
 - Each episode is split at its own scene headings (from audio/epNN.timing.json), so every reel
   starts and ends on a complete narration line and tells one moment of the story.
-- The hook is its own reel. Story scenes and the resolution become reels; the recap of the last
-  episode and the closing are skipped. A scene over 60 s is split at line boundaries into equal
-  parts; a scene under 22 s is joined to the next one when the two fit in 60 s.
+- About 20 s each: a scene is cut into runs of whole lines of roughly 20 s (a short leftover joins
+  the reel before it). The hook, story scenes and the resolution become reels; the recap of the
+  last episode and the closing are skipped.
 - Picture: the episode video (pictures already in sync with the voice) in the middle at full
   width, a blurred copy of it filling the frame behind. Top: series name and the scene's title.
-  Below the picture: the narration as Hindi captions. Bottom: which episode has the full story.
+  Below the picture: the narration as Hindi captions, then "Please follow the page" and which
+  episode has the full story. All text stays inside the area that Instagram, Facebook and
+  YouTube Shorts leave clear of their buttons and caption bar.
 """
 import glob, json, math, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "reels")
-MAX, MIN, TAIL = 60.0, 22.0, 0.6
+TARGET, LOW, HI, MAX, TAIL = 20.0, 10.0, 26.0, 40.0, 0.6
 SKIP = ("कथा का द्वार", "समापन")
 
 
@@ -39,50 +41,31 @@ def nice_title(raw):
 
 
 def plan(ep):
+    """About 20 s per reel: whole narration lines, never crossing a scene heading."""
     sc, dur = scenes(ep)
     units = []
     for s in sc:
         if any(s["title"].startswith(k) for k in SKIP):
             continue
-        ls = s["lines"]
-        d = ls[-1][1] - ls[0][0]
         kind = "hook" if s["title"] == "हुक" else "end" if s["title"].startswith("समाधान") else "story"
-        if d <= MAX:
-            units.append({"kind": kind, "title": s["title"], "lines": ls})
-            continue
-        k = math.ceil(d / 55.0)
-        target = d / k
-        part, start = [], ls[0][0]
-        for ln in ls:
-            if part and ln[1] - start > target + 8 and len(units) >= 0:
-                units.append({"kind": kind, "title": s["title"], "lines": part})
-                part, start = [], ln[0]
+        chunks, part = [], []
+        for ln in s["lines"]:
+            if part and (ln[1] - part[0][0] > HI or (part[-1][1] - part[0][0] >= TARGET - 3
+                                                      and ln[1] - part[0][0] > TARGET + 4)):
+                chunks.append(part); part = []
             part.append(ln)
-        units.append({"kind": kind, "title": s["title"], "lines": part})
-    # join a short story scene to the next one when they fit together
-    merged = []
-    for u in units:
-        if (merged and merged[-1]["kind"] == "story" and u["kind"] in ("story", "end")
-                and merged[-1]["lines"][-1][1] - merged[-1]["lines"][0][0] < MIN
-                and u["lines"][-1][1] - merged[-1]["lines"][0][0] <= MAX):
-            merged[-1]["lines"] += u["lines"]
-            continue
-        if (merged and u["kind"] == "end" and u["lines"][-1][1] - u["lines"][0][0] < MIN
-                and u["lines"][-1][1] - merged[-1]["lines"][0][0] <= MAX - 1):
-            merged[-1]["lines"] += u["lines"]      # a short resolution finishes the reel before it
-            continue
-        merged.append(dict(u))
-    # a part still over 60 s (one very long line) is cut back to whole lines that fit
+        if part:
+            if chunks and part[-1][1] - part[0][0] < LOW and part[-1][1] - chunks[-1][0][0] <= HI + 6:
+                chunks[-1] = chunks[-1] + part          # a short leftover finishes the reel before it
+            else:
+                chunks.append(part)
+        units += [{"kind": kind, "title": s["title"], "lines": c} for c in chunks]
     final = []
-    for u in merged:
+    for u in units:
         ls = u["lines"]
-        while ls[-1][1] - ls[0][0] > MAX - 1 and len(ls) > 1:
-            ls = ls[:-1]
-        u["lines"] = ls
         u["t0"] = max(0.0, ls[0][0] - 0.25)
-        u["t1"] = min(dur, ls[-1][1] + TAIL)
-        u["t1"] = min(u["t1"], u["t0"] + MAX)
-        if u["t1"] - u["t0"] >= 10:
+        u["t1"] = min(dur, ls[-1][1] + TAIL, u["t0"] + MAX)
+        if u["t1"] - u["t0"] >= 6:
             final.append(u)
     return final
 
@@ -121,10 +104,11 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Series,Noto Serif Devanagari,66,&H0037C3F2,&H0037C3F2,&H00100404,&H96000000,1,0,0,0,100,100,0,0,1,5,3,8,60,60,250,1
-Style: Title,Noto Serif Devanagari,74,&H00E6F5FF,&H00E6F5FF,&H00100404,&H96000000,1,0,0,0,100,100,0,0,1,5,3,8,70,70,360,1
-Style: Cap,Noto Sans Devanagari,62,&H00FFFFFF,&H00FFFFFF,&H00100404,&HA0000000,1,0,0,0,100,100,0,0,1,5,2,8,70,70,1320,1
-Style: Foot,Noto Sans Devanagari,46,&H0037C3F2,&H0037C3F2,&H00100404,&H96000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,150,1
+Style: Series,Noto Serif Devanagari,64,&H0037C3F2,&H0037C3F2,&H00100404,&H96000000,1,0,0,0,100,100,0,0,1,5,3,8,90,90,250,1
+Style: Title,Noto Serif Devanagari,70,&H00E6F5FF,&H00E6F5FF,&H00100404,&H96000000,1,0,0,0,100,100,0,0,1,5,3,8,110,110,350,1
+Style: Cap,Noto Sans Devanagari,58,&H00FFFFFF,&H00FFFFFF,&H00100404,&HA0000000,1,0,0,0,100,100,0,0,1,5,2,8,130,130,1290,1
+Style: Follow,Noto Sans Devanagari,50,&H00100404,&H00100404,&H0037C3F2,&H00000000,1,0,0,0,100,100,0,0,3,16,0,8,130,130,1490,1
+Style: Foot,Noto Sans Devanagari,42,&H0037C3F2,&H0037C3F2,&H00100404,&H96000000,1,0,0,0,100,100,0,0,1,4,2,8,130,130,1585,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -132,7 +116,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = [f"Dialogue: 0,0:00:00.00,{ass_time(d)},Series,,0,0,0,,सूर्यवंश कथा"]
     if title:
         ev.append(f"Dialogue: 0,0:00:00.00,{ass_time(d)},Title,,0,0,0,,{esc(title)}")
-    ev.append(f"Dialogue: 0,0:00:00.00,{ass_time(d)},Foot,,0,0,0,,पूरी कथा: सूर्यवंश कथा — भाग {ep}")
+    ev.append(f"Dialogue: 0,0:00:00.00,{ass_time(d)},Follow,,0,0,0,,Please follow the page")
+    ev.append(f"Dialogue: 0,0:00:00.00,{ass_time(d)},Foot,,0,0,0,,पूरी कथा YouTube पर: सूर्यवंश कथा — भाग {ep}")
     for a, b, s in cues:
         if b <= u["t0"] or a >= u["t1"]:
             continue
@@ -168,8 +153,9 @@ def caption_text(ep, u, ep_title):
     first = u["lines"][0][2]
     t = nice_title(u["title"]) or ep_title
     return (f"{t} | सूर्यवंश कथा भाग {ep}\n{first}\n"
-            f"पूरी कथा चैनल पर: सूर्यवंश कथा — भाग {ep}\n"
-            f"#सूर्यवंश #रामायण #भागवत #shorts #ramayan #ikshvaku")
+            f"Please follow the page for the next part 🙏\n"
+            f"पूरी कथा YouTube पर: सूर्यवंश कथा — भाग {ep}\n"
+            f"#सूर्यवंश #रामायण #भागवत #ramayan #ikshvaku #sanatandharma #hindumythology #reels #shorts")
 
 
 def ep_title(ep):
