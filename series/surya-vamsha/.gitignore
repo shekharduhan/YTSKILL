@@ -4,3 +4,5 @@
 video/
 *.new
 youtube-upload-*.zip
+reels/**/*.mp4
+reels/**/.*.ass
