@@ -233,7 +233,7 @@ def record(r):
 
 
 if __name__ == "__main__":
-    step, ids = sys.argv[1], sys.argv[2:]
+    step, ids = sys.argv[1], [a for a in sys.argv[2:] if not a.startswith("--")]
     R = reels()
     pick = sorted(R) if ids in (["all"], []) else ids
     if step == "voice":
