@@ -43,6 +43,39 @@ def reels():
     return {r["id"]: r for r in out}
 
 
+PHOTOS = os.path.join(BASE, "photos")      # optional real photo per reel: photos/<id>.jpg (credit in photos/credits.json)
+
+
+def photo_bg(r):
+    """A darkened, vignetted copy of the reel's photo, a little larger than the frame so it can drift."""
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
+    src = os.path.join(PHOTOS, r["id"] + ".jpg")
+    if not os.path.exists(src):
+        return None
+    out = os.path.join(CACHE, f"photo-{r['id']}.png")
+    if os.path.exists(out) and os.path.getmtime(out) > os.path.getmtime(src):
+        return out
+    os.makedirs(CACHE, exist_ok=True)
+    BW, BH = 1188, 2112
+    im = Image.open(src).convert("RGB")
+    k = max(BW / im.width, BH / im.height)
+    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    x, y = (im.width - BW) // 2, (im.height - BH) // 2
+    im = im.crop((x, y, x + BW, y + BH))
+    im = ImageEnhance.Color(ImageEnhance.Brightness(im).enhance(0.62)).enhance(0.9)
+    sh = Image.new("L", (BW, BH), 0)                # dark band behind the words, darker edges
+    d = ImageDraw.Draw(sh)
+    for yy in range(BH):
+        c = yy / BH
+        band = max(0.0, 1 - abs(c - 0.47) / 0.22)
+        edge = max(0.0, (abs(c - 0.5) - 0.32) / 0.18)
+        d.line([(0, yy), (BW, yy)], fill=int(255 * min(0.78, 0.5 * band + 0.75 * edge)))
+    sh = sh.filter(ImageFilter.GaussianBlur(40))
+    im = Image.composite(Image.new("RGB", (BW, BH), (8, 5, 3)), im, sh)
+    im.save(out)
+    return out
+
+
 def background(fmt):
     """A large square image (so it can turn without showing corners): gradient + mandala + vignette."""
     from PIL import Image, ImageDraw, ImageFilter
@@ -186,11 +219,17 @@ def render(r, force=False):
     ass, bed = out + ".ass", out + ".bed.wav"
     write_ass(ass, r, spans, d)
     sound(d, bed, [s[2] for s in spans if s[0] == "card"], dry=bool(vlen))
-    bg = background(r["format"])
     frames = int(d * FPS)
-    v = (f"[0:v]rotate=a='t*0.012':ow=2300:oh=2300,"
-         f"scale=w='2300*(1+0.06*sin(PI*n/{frames}))':h=-1:eval=frame,crop={W}:{H},setsar=1,fps={FPS},"
-         f"ass='{ass}',format=yuv420p[v]")
+    bg = photo_bg(r)
+    if bg:                                       # real photo: slow push-in, gentle drift
+        v = (f"[0:v]scale=w='1188*(1+0.10*n/{frames})':h=-1:eval=frame,"
+             f"crop={W}:{H}:x='(iw-{W})/2+40*sin(PI*n/{frames})':y='(ih-{H})/2',setsar=1,fps={FPS},"
+             f"ass='{ass}',format=yuv420p[v]")
+    else:
+        bg = background(r["format"])
+        v = (f"[0:v]rotate=a='t*0.012':ow=2300:oh=2300,"
+             f"scale=w='2300*(1+0.06*sin(PI*n/{frames}))':h=-1:eval=frame,crop={W}:{H},setsar=1,fps={FPS},"
+             f"ass='{ass}',format=yuv420p[v]")
     inputs = ["-loop", "1", "-t", f"{d:.3f}", "-i", bg, "-i", bed]
     amix = "[1:a]anull[a]"
     if vlen:
