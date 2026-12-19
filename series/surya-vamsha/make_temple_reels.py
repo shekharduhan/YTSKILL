@@ -156,7 +156,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     open(path, "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
 
 
-def sound(d, path, card_starts):
+def sound(d, path, card_starts, dry=False):
     """Bell at the start (and a soft one at each card) over a tanpura-like drone, from sine waves."""
     drone = ("0.30*sin(2*PI*130.81*t)+0.18*sin(2*PI*196.00*t)+0.22*sin(2*PI*261.63*t)"
              "+0.05*sin(2*PI*392.0*t)+0.03*sin(2*PI*523.25*t)")
@@ -164,7 +164,7 @@ def sound(d, path, card_starts):
                           f"sin(2*PI*523.25*(t-{t0:.2f}))+0.6*sin(2*PI*1318.5*(t-{t0:.2f}))+0.35*sin(2*PI*2093*(t-{t0:.2f})))")
     expr = f"({drone})*(0.75+0.25*sin(2*PI*0.18*t))*0.35" + bell(0.05, 0.55) + "".join(bell(t, 0.10) for t in card_starts)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", f"aevalsrc='{expr}':s=44100:d={d:.2f}",
-                    "-af", f"lowpass=f=4000,aecho=0.8:0.6:70|110:0.22|0.15,afade=t=in:d=0.02,"
+                    "-af", f"lowpass=f=4000,{'' if dry else 'aecho=0.8:0.6:70|110:0.22|0.15,'}afade=t=in:d=0.02,"
                            f"afade=t=out:st={max(0, d - 1.2):.2f}:d=1.2,volume=0.32",
                     "-ac", "1", path], check=True)
 
@@ -185,7 +185,7 @@ def render(r, force=False):
     spans, d = timeline(r, vlen)
     ass, bed = out + ".ass", out + ".bed.wav"
     write_ass(ass, r, spans, d)
-    sound(d, bed, [s[2] for s in spans if s[0] == "card"])
+    sound(d, bed, [s[2] for s in spans if s[0] == "card"], dry=bool(vlen))
     bg = background(r["format"])
     frames = int(d * FPS)
     v = (f"[0:v]rotate=a='t*0.012':ow=2300:oh=2300,"
