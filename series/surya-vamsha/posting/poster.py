@@ -180,6 +180,54 @@ def run_due(now_ist, max_items=8):
     return [it["id"] for it, _ in picks]
 
 
+# ---- Drive mode: every Claude session gets its own /mnt/files, so background sessions read
+# everything from the Google Drive folder "Ananta auto-posting" instead (index.json maps names to ids).
+DRIVE_IDS = {}
+
+def _drive_get(fid):
+    import requests
+    r, e = run_composio_tool("GOOGLEDRIVE_DOWNLOAD_FILE", {"fileId": fid})
+    if e: raise RuntimeError("drive get: " + str(e)[:200])
+    return requests.get(r["data"]["downloaded_file_content"]["s3url"], timeout=120).content
+
+def drive_boot(index_id):
+    """Load schedule, metadata and state from Drive into /tmp/ap and point the poster at it."""
+    g = globals()
+    g["ROOT"] = "/tmp/ap"; g["STATE"] = "/tmp/ap/post_state.json"; g["LOG"] = "/tmp/ap/post_log.txt"
+    for d in ("/tmp/ap/temples", "/tmp/ap/faceless", "/tmp/ap/us"): os.makedirs(d, exist_ok=True)
+    idx = json.loads(_drive_get(index_id)); DRIVE_IDS.clear(); DRIVE_IDS.update(idx)
+    for name, path in (("schedule.json", "schedule.json"), ("temple_manifest.json", "temples/manifest.json"),
+                       ("faceless_meta.json", "faceless/meta.json"), ("us_meta.json", "us/meta.json"),
+                       ("post_state.json", "post_state.json")):
+        if name in idx: open(f"/tmp/ap/{path}", "wb").write(_drive_get(idx[name]))
+    return len(idx)
+
+def drive_push_state():
+    if "post_state.json" not in DRIVE_IDS: return
+    r, e = run_composio_tool("GOOGLEDRIVE_EDIT_FILE", {"file_id": DRIVE_IDS["post_state.json"],
+        "content": open(STATE).read(), "mime_type": "application/json"})
+    if e: log("state push ERROR " + str(e)[:200])
+
+_queue_local = queue
+def queue():
+    items = _queue_local()
+    for it in items:
+        k = it["id"] + ".mp4"
+        if not it.get("drive_id") and k in DRIVE_IDS: it["drive_id"] = DRIVE_IDS[k]
+    return items
+
+_json_dump = __import__("json").dump
+def _dump_and_push(obj, fp, *a, **k):
+    _json_dump(obj, fp, *a, **k)
+    if DRIVE_IDS and getattr(fp, "name", "") == STATE:
+        fp.flush(); drive_push_state()
+
+class _J:   # json shim so every state save inside run_due also updates Drive
+    def __getattr__(self, n): return getattr(__import__("json"), n)
+    dump = staticmethod(_dump_and_push)
+json = _J()
+
+
 US_SLOTS = ["06:47", "22:47"]          # IST = 8:17 PM and 12:17 PM US Eastern
 def add_us(ids, first_day="2026-12-21"):
     """Append US shorts to the schedule, filling the next free US slots from first_day 22:47 on."""
