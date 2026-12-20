@@ -1,0 +1,5 @@
+duration 36.1s  words 103  whisper-match 100%
+
+SCRIPT: He chained up Death itself. Then nobody could die. Sisyphus, the slyest king of Corinth, catches Death and binds him in chains. Suddenly nobody dies, not even soldiers in battle. Then the war god Ares frees Death and hands Sisyphus over. But Sisyphus has secretly told his wife to skip his funeral. He begs Hades to let him go scold her, then lives on to old age. His punishment: forever push a boulder uphill, and watch it roll back down. The smartest man alive, stuck forever with the dumbest job. Was he a hero who beat death, or a cheat who earned it?
+
+HEARD:  He chained up death itself. Then nobody could die. Sisyphus, the slyest king of Corinth, catches death and binds him in chains. Suddenly nobody dies, not even soldiers in battle. Then the war god Ares frees death and hands Sisyphus over. But Sisyphus has secretly told his wife to skip his funeral. He begs Hades to let him go scold her, then lives on to old age. His punishment, forever push a boulder uphill and watch it roll back down. The smartest man alive, stuck forever with the dumbest job. Was he a hero who beat death or a cheat who earned it?

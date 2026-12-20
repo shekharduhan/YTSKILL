@@ -39,6 +39,14 @@ def _vf(it):
     return _s3(it["path"])
 
 def _s3(path):
+    # Workbench storage can't hold files over ~20 MB, so big videos are kept as path.part0, .part1, ...
+    if not os.path.exists(path) and os.path.exists(path + ".part0"):
+        import glob, shutil
+        tmp = "/tmp/" + os.path.basename(path)
+        with open(tmp, "wb") as o:
+            for p in sorted(glob.glob(path + ".part*")):
+                with open(p, "rb") as f: shutil.copyfileobj(f, o)
+        path = tmp
     d, e = upload_local_file(path)
     if e: raise RuntimeError("stage: " + e)
     return {"name": os.path.basename(path), "mimetype": "video/mp4", "s3key": d["s3key"]}
