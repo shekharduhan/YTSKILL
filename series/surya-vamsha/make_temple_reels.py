@@ -46,6 +46,14 @@ def reels():
 PHOTOS = os.path.join(BASE, "photos")      # optional real photo per reel: photos/<id>.jpg (credit in photos/credits.json)
 
 
+def photo_credit(rid):
+    try:
+        with open(os.path.join(PHOTOS, "credits.json"), encoding="utf-8") as f:
+            return json.load(f).get(rid, {})
+    except FileNotFoundError:
+        return {}
+
+
 def photo_bg(r):
     """A darkened, vignetted copy of the reel's photo, a little larger than the frame so it can drift."""
     from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
@@ -53,14 +61,16 @@ def photo_bg(r):
     if not os.path.exists(src):
         return None
     out = os.path.join(CACHE, f"photo-{r['id']}.png")
-    if os.path.exists(out) and os.path.getmtime(out) > os.path.getmtime(src):
+    if os.path.exists(out) and os.path.getmtime(out) > max(os.path.getmtime(src), os.path.getmtime(os.path.join(PHOTOS, "credits.json"))):
         return out
     os.makedirs(CACHE, exist_ok=True)
     BW, BH = 1188, 2112
     im = Image.open(src).convert("RGB")
     k = max(BW / im.width, BH / im.height)
     im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
-    x, y = (im.width - BW) // 2, (im.height - BH) // 2
+    fx = photo_credit(r["id"]).get("fx", 0.5)       # where the temple sits across the photo
+    x = min(max(round(fx * im.width - BW / 2), 0), im.width - BW)
+    y = (im.height - BH) // 2
     im = im.crop((x, y, x + BW, y + BH))
     im = ImageEnhance.Color(ImageEnhance.Brightness(im).enhance(0.62)).enhance(0.9)
     sh = Image.new("L", (BW, BH), 0)                # dark band behind the words, darker edges
@@ -245,13 +255,23 @@ def render(r, force=False):
     return out
 
 
+def credit_line(rid):
+    c = photo_credit(rid)
+    if not c or not os.path.exists(os.path.join(PHOTOS, rid + ".jpg")):
+        return ""
+    if c["license"] in ("CC0", "Public domain"):
+        return "📷 Photo: Wikimedia Commons (public domain)\n"
+    return f"📷 Photo: {c['artist']} / Wikimedia Commons, {c['license']}\n"
+
+
 def posts(day):
     rows = []
     for r in sorted((x for x in reels().values() if x["day"] == day), key=lambda x: x["slot"]):
         rows.append(f"{r['id']}.mp4   [{r['badge']}]  {r.get('temple', '')}\n{r['caption'].strip()}\n"
-                    f"{' '.join(r['hashtags'])}\nPIN THIS COMMENT: {r['pinned_comment'].strip()}\n")
+                    f"{credit_line(r['id'])}{' '.join(r['hashtags'])}\nPIN THIS COMMENT: {r['pinned_comment'].strip()}\n")
     open(os.path.join(OUT, f"day{day:02d}", "posts.txt"), "w", encoding="utf-8").write(
-        f"Day {day}: post in this order, spread through the day.\n\n" + "\n".join(rows))
+        f"Day {day}: post in this order, spread through the day.\n"
+        "Voice: F5-Hindi by SPRING Lab, IIT Madras (CC BY 4.0). Put this line in your bio once.\n\n" + "\n".join(rows))
 
 
 def record(r):
