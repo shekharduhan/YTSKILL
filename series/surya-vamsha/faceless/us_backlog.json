@@ -2,12 +2,12 @@
  {
   "topic": "Perseus and Medusa's head",
   "angle": "Sent to bring back the head of a woman whose gaze turned men to stone; he only ever looked at her in a mirror-bright shield.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Theseus and the Minotaur",
   "angle": "A maze no one escaped, a monster at its centre, and a princess with a ball of thread. Then he forgot to change his sails, and his father jumped.",
-  "used": false
+  "used": true
  },
  {
   "topic": "The Trojan Horse",
@@ -17,37 +17,37 @@
  {
   "topic": "Odysseus and the Cyclops",
   "angle": "He told the giant his name was 'Nobody'. So when the Cyclops screamed for help, he shouted 'Nobody is hurting me'.",
-  "used": false
+  "used": true
  },
  {
   "topic": "The Sirens and Odysseus' wax",
   "angle": "Every sailor who heard the song died. He had himself tied to the mast so he could hear it and live.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Hercules' first labour: the Nemean lion",
   "angle": "Its skin could not be cut by any weapon, so he strangled it, then wore it as armour.",
-  "used": false
+  "used": true
  },
  {
   "topic": "The Hydra",
   "angle": "Cut off one head and two grow back. His nephew burned each neck shut.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Persephone and the pomegranate",
   "angle": "She ate six seeds in the underworld. That is why, the Greeks said, we have winter.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Phaethon drives the sun",
   "angle": "A boy asked his father, the Sun, for one day with his chariot. He lost control and scorched the earth; Zeus struck him down.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Atalanta and the golden apples",
   "angle": "The fastest runner alive would only marry a man who beat her in a race. He cheated with three golden apples.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Echo's curse (Hera)",
@@ -57,7 +57,8 @@
  {
   "topic": "Actaeon and Artemis",
   "angle": "A hunter saw a goddess bathing by accident. She turned him into a stag, and his own hounds didn't recognise him.",
-  "used": false
+  "used": false,
+  "note": "skip: nude-heavy art"
  },
  {
   "topic": "Daedalus' labyrinth trap",
@@ -67,22 +68,23 @@
  {
   "topic": "Pygmalion",
   "angle": "A sculptor fell in love with his own statue. Aphrodite made her breathe.",
-  "used": false
+  "used": false,
+  "note": "skip: nude-heavy art"
  },
  {
   "topic": "Hades and the coin for the ferryman",
   "angle": "The Greeks buried their dead with a coin to pay Charon. Without it you wandered the riverbank for a hundred years.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Thor's hammer stolen (Thrymskvida)",
   "angle": "A giant stole Thor's hammer and demanded Freya as his bride. So Thor put on a wedding dress.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Fenrir the wolf and the unbreakable ribbon",
   "angle": "The gods bound a wolf with a ribbon made of a cat's footstep and a fish's breath; Tyr lost his hand.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Odin's eye at Mimir's well",
