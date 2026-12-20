@@ -6,3 +6,6 @@ __pycache__/
 series/surya-vamsha/temples/photos/*.jpg
 series/surya-vamsha/reports/temple_voice.log
 series/surya-vamsha/reports/temple_render.log
+series/surya-vamsha/faceless/src/
+series/surya-vamsha/faceless/sheets/
+series/surya-vamsha/faceless/transcribe.log
