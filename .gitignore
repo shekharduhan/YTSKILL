@@ -4,3 +4,4 @@ __pycache__/
 .env
 .env.local
 series/surya-vamsha/temples/photos/*.jpg
+series/surya-vamsha/reports/temple_voice.log
