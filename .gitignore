@@ -9,3 +9,7 @@ series/surya-vamsha/reports/temple_render.log
 series/surya-vamsha/faceless/src/
 series/surya-vamsha/faceless/sheets/
 series/surya-vamsha/faceless/transcribe.log
+series/surya-vamsha/faceless/stories/*/*.jpg
+series/surya-vamsha/faceless/out/
+series/surya-vamsha/faceless/tmp/
+series/surya-vamsha/faceless/qc/*.jpg

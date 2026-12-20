@@ -24,6 +24,8 @@ def queue():
         items.append(dict(r, kind="temple", path=p))
     for r in _load(f"{ROOT}/faceless/meta.json", []):
         items.append(dict(r, kind="faceless", path=None))
+    for r in _load(f"{ROOT}/us/meta.json", []):
+        items.append(dict(r, kind="us", path=f"{ROOT}/us/{r['id']}.mp4"))
     return items
 
 def _vf(it):
@@ -168,3 +170,23 @@ def run_due(now_ist, max_items=8):
         except Exception: log("CRASH " + traceback.format_exc()[-800:])
     t = threading.Thread(target=go, daemon=True); t.start(); globals()["_t"] = t
     return [it["id"] for it, _ in picks]
+
+
+US_SLOTS = ["06:47", "22:47"]          # IST = 8:17 PM and 12:17 PM US Eastern
+def add_us(ids, first_day="2026-12-21"):
+    """Append US shorts to the schedule, filling the next free US slots from first_day 22:47 on."""
+    import datetime as _dt
+    sch = _load(f"{ROOT}/schedule.json", [])
+    taken = {s["when"] for s in sch if s["kind"] == "us"}
+    have = {s["id"] for s in sch if s["kind"] == "us"}
+    d = _dt.date.fromisoformat(first_day); added = []
+    for i in ids:
+        if i in have: continue
+        while True:
+            free = [t for t in US_SLOTS if f"{d} {t}" not in taken and f"{d} {t}" >= first_day + " 22:47"]
+            if free: break
+            d += _dt.timedelta(days=1)
+        w = f"{d} {free[0]}"; taken.add(w)
+        sch.append({"when": w, "id": i, "kind": "us", "platforms": ["ig", "fb", "yt"], "title": i}); added.append((i, w))
+    sch.sort(key=lambda x: x["when"]); json.dump(sch, open(f"{ROOT}/schedule.json", "w"), ensure_ascii=False)
+    return added
