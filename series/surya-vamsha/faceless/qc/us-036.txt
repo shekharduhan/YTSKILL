@@ -1,0 +1,5 @@
+duration 34.6s  words 98  whisper-match 100%  timing-fixes 1
+
+SCRIPT: A king threatened Sparta. They answered with one word. Philip of Macedon has crushed Athens and Thebes, and Greece is bowing to him. Only proud Sparta still refuses to kneel to him. So Philip sends a message: if I invade Laconia, I will drive you out. The Spartans read it, and they write back a single word. Their whole reply, in full, is just: If. Philip never takes Sparta, and neither does his son, Alexander the Great. Their home, Laconia, gave English the word laconic: saying a lot with almost nothing. Was it genius, or just stubborn pride?
+
+HEARD:  A king threatened Sparta. They answered with one word. Philip of Macedon has crushed Athens and Thebes, and Greece is bowing to him. Only proud Sparta still refuses to kneel to him. So Philip sends a message. If I invade Laconia, I will drive you out. The Spartans read it, and they write back a single word. Their whole reply in full is just if. Philip never takes Sparta, and neither does his son, Alexander the Great. Their home, Laconia, gave English the word laconic, saying a lot with almost nothing. Was it genius or just stubborn pride?

@@ -1,0 +1,5 @@
+duration 34.7s  words 100  whisper-match 96%  timing-fixes 2
+
+SCRIPT: Nero fiddled while Rome burned. Except he couldn't have. In the summer of sixty-four AD, fire breaks out near the Circus Maximus. For six days, the flames tear through the crowded heart of Rome. Nero is away at Antium, and he rushes back to the city. He opens his own gardens to the homeless and cuts the price of grain. Still, a rumor spreads that he sang of burning Troy while Rome burned. If he played anything, it was a lyre. The violin wouldn't be invented for almost fifteen hundred years. Was Nero a monster, or history's most famous scapegoat?
+
+HEARD:  Nero fiddled while Rome burned, except he couldn't have. In the summer of 64 AD, fire breaks out near the Circus Maximus. For six days, the flames tear through the crowded heart of Rome. Nero is away at Antium, and he rushes back to the city. He opens his own gardens to the homeless and cuts the price of grain. Still, a rumor spreads that he sang of burning Troy while Rome burned. If he played anything, it was a liar. The violin wouldn't be invented for almost 1 ,500 years. Was Nero a monster, or history's most famous scapegoat?

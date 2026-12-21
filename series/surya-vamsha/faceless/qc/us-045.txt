@@ -1,0 +1,5 @@
+duration 33.1s  words 103  whisper-match 100%  timing-fixes 2
+
+SCRIPT: As a baby, he tried to eat the sun. Hanuman is the son of the wind god Vayu, born with incredible strength. One morning he wakes up hungry and sees the rising sun. He thinks it is a ripe fruit, and leaps into the sky. To stop him, the god Indra strikes him with a thunderbolt. The baby falls with a broken jaw, and his furious father stops the wind. With no air, every living thing begins to suffocate. So the gods heal him, and his broken jaw gives him his name. Was the baby reckless, or were the gods the real problem?
+
+HEARD:  As a baby, he tried to eat the sun. Hanuman is the son of the wind god Vayu, born with incredible strength. One morning he wakes up hungry and sees the rising sun. He thinks it is a ripe fruit and leaps into the sky. To stop him, the god Indra strikes him with a thunderbolt. The baby falls with a broken jaw, and his furious father stops the wind. With no air, every living thing begins to suffocate. So the gods heal him, and his broken jaw gives him his name. Was the baby reckless, or were the gods the real problem?

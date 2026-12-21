@@ -1,0 +1,5 @@
+duration 35.7s  words 102  whisper-match 99%  timing-fixes 1
+
+SCRIPT: He was born invincible, and gave it away on purpose. Karna is the secret son of Princess Kunti and Surya, the sun god. He is born with golden armor that no weapon can pierce. Indra, king of the gods, fears it will protect Karna against Arjuna. The sun god warns Karna in a dream: Indra will come disguised. But Karna has sworn to refuse no priest anything he asks. When the disguised god asks, Karna cuts off his armor and gives it. Years later, without his armor, he falls to Arjuna in battle. Was Karna the greatest giver, or the biggest fool?
+
+HEARD:  He was born invincible and gave it away on purpose. Karna is the secret son of Princess Kunti in Surya, the Sun God. He is born with golden armor that no weapon can pierce. Indra, king of the gods, fears it will protect Karna against Arjuna. The Sun God warns Karna in a dream, Indra will come disguised, but Karna has sworn to refuse no priest anything he asks. When the disguised god asks, Karna cuts off his armor and gives it. Years later, without his armor, he falls to Arjuna in battle. Was Karna the greatest giver or the biggest fool?
