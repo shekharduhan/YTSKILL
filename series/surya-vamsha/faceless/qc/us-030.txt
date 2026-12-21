@@ -1,4 +1,4 @@
-duration 36.1s  words 103  whisper-match 98%
+duration 36.1s  words 103  whisper-match 98%  timing-fixes 89
 
 SCRIPT: He found eternal life. Then a snake stole it. When his friend Enkidu dies, King Gilgamesh becomes terrified of death. He crosses the waters of death to find Utnapishtim, the immortal flood survivor. Utnapishtim reveals a secret: a thorny plant beneath the sea restores youth. Gilgamesh ties heavy stones to his feet and dives to pluck it. Heading home, he stops to bathe in a pool of cool water. A snake smells the plant, steals it, and sheds its skin. The king who fought monsters sits down and weeps, beaten by a snake. Was it a cruel accident, or the lesson he needed?
 
