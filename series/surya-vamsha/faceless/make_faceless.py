@@ -74,6 +74,27 @@ def word_times(audio, s, spans):
             step = max(0.08, (hi - lo) / (j - run))
             for n, jj in enumerate(idx[run:j]):
                 script[jj]["t"] = (lo + n * step, lo + (n + 1) * step)
+    # keep every word inside its own sentence's audio span and in strictly increasing order,
+    # so a wrong Whisper match can't stretch a caption across scenes or overlap the next one
+    fixed = 0
+    for i, sc in enumerate(s["scenes"]):
+        idx = [j for j, x in enumerate(script) if x["scene"] == i]
+        a0, a1 = spans[i]
+        n = len(idx)
+        for k, j in enumerate(idx):
+            st, en = script[j]["t"]
+            st2 = min(max(st, a0), a1 - 0.05 * (n - k))
+            en2 = min(max(en, st2 + 0.05), a1)
+            if abs(st2 - st) > 0.15: fixed += 1
+            script[j]["t"] = (st2, en2)
+        prev = a0 - 1
+        for k, j in enumerate(idx):
+            st, en = script[j]["t"]
+            if st <= prev:
+                if prev + 0.04 - st > 0.15: fixed += 1
+                st = prev + 0.04
+            script[j]["t"] = (st, max(en, st + 0.04)); prev = st
+    s["_fixed_words"] = fixed
     matched = sum(1 for blk in sm.get_matching_blocks() for _ in range(blk.size))
     return script, matched / max(1, len(script)), " ".join(h[0] for h in heard)
 
@@ -111,8 +132,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             txt = " ".join(("{\\c&H2A30E8&}" + x["w"].upper() + "{\\c&HFFFFFF&}") if k == wi else x["w"].upper()
                            for k, x in enumerate(c))
             pop = "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}" if wi == 0 else ""
-            ev.append(f"Dialogue: 0,{ass_time(st)},{ass_time(max(en, st + 0.05))},Cap,,0,0,0,,{{\\pos({W//2},{int(H*0.47)})}}{pop}{txt}")
-    open(path, "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
+            ev.append([st, max(en, st + 0.05), f"Cap,,0,0,0,,{{\\pos({W//2},{int(H*0.47)})}}{pop}{txt}"])
+    ev.sort(key=lambda e: e[0])
+    for k in range(len(ev) - 1):                 # never two captions on screen at once
+        ev[k][1] = min(ev[k][1], ev[k + 1][0])
+    lines = [f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{t}" for a, b, t in ev if b - a >= 0.02]
+    open(path, "w", encoding="utf-8").write(head + "\n".join(lines) + "\n")
 
 def picture(sc, sid, n):
     from PIL import Image, ImageEnhance
@@ -162,7 +187,7 @@ def render(story_path):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", f"fps={len(durs)/total:.4f},scale=180:-1,tile=6x2",
                     "-frames:v", "1", os.path.join(QC, sid + ".jpg")], check=True)
     script_txt = " ".join(sc["text"] for sc in s["scenes"])
-    open(os.path.join(QC, sid + ".txt"), "w").write(f"duration {total:.1f}s  words {len(words)}  whisper-match {match:.0%}\n\nSCRIPT: {script_txt}\n\nHEARD:  {heard}\n")
+    open(os.path.join(QC, sid + ".txt"), "w").write(f"duration {total:.1f}s  words {len(words)}  whisper-match {match:.0%}  timing-fixes {s.get('_fixed_words',0)}\n\nSCRIPT: {script_txt}\n\nHEARD:  {heard}\n")
     print(f"made {sid} {total:.1f}s match {match:.0%}")
     return out, total, match
 
