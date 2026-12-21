@@ -12,7 +12,7 @@
  {
   "topic": "The Trojan Horse",
   "angle": "Ten years of war ended by a gift. One priest, Laocoon, warned them, and sea serpents came for him.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Odysseus and the Cyclops",
@@ -52,7 +52,8 @@
  {
   "topic": "Echo's curse (Hera)",
   "angle": "Hera cursed a nymph so she could only repeat the last words of others.",
-  "used": false
+  "used": true,
+  "note": "skip: overlaps us-006 (Echo and Narcissus)"
  },
  {
   "topic": "Actaeon and Artemis",
@@ -63,7 +64,7 @@
  {
   "topic": "Daedalus' labyrinth trap",
   "angle": "The greatest inventor built a maze so good he could barely find the way out himself, then was locked in a tower.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Pygmalion",
@@ -209,36 +210,36 @@
  {
   "topic": "King Arthur and the sword in the stone",
   "angle": "Only the true king could pull it out. A boy who wasn't even trying did.",
-  "used": false
+  "used": true
  },
  {
   "topic": "The Ship of Theseus paradox",
   "angle": "If you replace every plank of a ship, is it still the same ship?",
-  "used": false
+  "used": true
  },
  {
   "topic": "Midas' donkey ears",
   "angle": "After judging Apollo the loser in a music contest, Midas got donkey ears. His barber told the secret to a hole in the ground, and the reeds whispered it.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Prometheus and the fire",
   "angle": "He stole fire for humans, and Zeus chained him to a rock where an eagle ate his liver every day. Crop away nudity.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Psyche and Eros",
   "angle": "She was told never to look at her husband's face. One night she lit a lamp.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Baucis and Philemon",
   "angle": "The gods came disguised as beggars; only one poor old couple let them in.",
-  "used": false
+  "used": true
  },
  {
   "topic": "Niobe",
   "angle": "A mother bragged she had more children than a goddess. She was turned to a stone that never stops crying.",
-  "used": false
+  "used": true
  }
 ]
