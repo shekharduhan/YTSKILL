@@ -1,0 +1,5 @@
+duration 31.7s  words 101  whisper-match 95%
+
+SCRIPT: Sailors who heard this song never made it home. Circe warns him the Sirens' meadow is piled with human bones. He plugs his crew's ears with beeswax, but leaves his own open. Then he has his men tie him tight to the mast. "If I beg you to free me," he orders, "tie me tighter." The Sirens sing that they know everything that happens on Earth. He begs to be untied, but his deaf crew only adds more ropes. He heard the Sirens' song and lived, because he couldn't move. Was it genius, or a man too curious to say no?
+
+HEARD:  Sailors who heard this song never made it whole. Cersei warns him the siren's meadow is piled with human bones. He plugs his crew's ears with beast walks, but leaves his own open. Then he has his men tie him tight to the mast. If I beg you to free me, he orders, tie me tighter. The sirens sing that they know everything that happens on Earth. He begs to be untied, but his deaf crew only adds more ropes. He heard the siren's song and lived because he couldn't move. Was it genius or a man too curious to say no?

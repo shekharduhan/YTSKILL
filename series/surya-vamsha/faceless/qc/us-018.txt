@@ -1,0 +1,5 @@
+duration 32.2s  words 95  whisper-match 100%
+
+SCRIPT: Seven tiny seeds, the old myth says, gave us winter. Hades, king of the dead, seizes Persephone as she picks flowers. Her mother Demeter, goddess of the harvest, searches the whole earth. In her grief nothing grows, and the people begin to starve. So Zeus orders the girl returned, if she has eaten nothing below. But in the underworld, she has tasted seven pomegranate seeds. Now she must spend half of every year with Hades. So every winter is a mother mourning her missing daughter. Was it a trick by Hades, or her own choice?
+
+HEARD:  Seven tiny seeds, the old myth says, gave us winter. Hades, king of the dead, seizes Persephone as she picks flowers. Her mother Demeter, goddess of the harvest, searches the whole earth. In her grief, nothing grows, and the people begin to starve. So Zeus orders the girl returned, if she has eaten nothing below. But in the underworld, she has tasted seven pomegranate seeds. Now she must spend half of every year with Hades. So every winter, is a mother mourning her missing daughter? Was it a trick by Hades or her own choice?
