@@ -54,7 +54,9 @@ def word_times(audio, s, spans):
     for i, sc in enumerate(s["scenes"]):
         for w in sc["text"].split():
             script.append({"w": w, "scene": i})
-    segs, _ = whisper().transcribe(audio, language="en", word_timestamps=True, beam_size=1)
+    from scipy.signal import resample_poly          # Whisper expects 16 kHz; Kokoro gives 24 kHz
+    a16 = resample_poly(audio, 16000, SR).astype(np.float32) if SR != 16000 else audio
+    segs, _ = whisper().transcribe(a16, language="en", word_timestamps=True, beam_size=1)
     heard = [(x.word.strip(), x.start, x.end) for sg in segs for x in sg.words]
     sm = difflib.SequenceMatcher(a=[norm(x["w"]) for x in script], b=[norm(h[0]) for h in heard], autojunk=False)
     for blk in sm.get_matching_blocks():
