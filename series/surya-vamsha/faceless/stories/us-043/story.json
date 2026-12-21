@@ -1,21 +1,112 @@
-{"id": "us-043", "voice": "am_michael", "speed": 1.05,
+{
+ "id": "us-043",
+ "voice": "am_michael",
+ "speed": 1.05,
  "topic": "Savitri and Yama (Mahabharata)",
  "scenes": [
-  {"text": "A princess argued with Death, and Death lost.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/01.jpg", "fx": 0.55, "fy": 0.45, "art": "Savitri's defeat of the god of death, Yama, Calcutta Art Studio, c. 1880s", "page": "https://commons.wikimedia.org/wiki/File:Savitri%27s_defeat_of_the_god_of_death,_Yama.jpg", "license": "Public domain"},
-  {"text": "Princess Savitri chose Satyavan, an exiled prince, for her husband.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/02.jpg", "fx": 0.5, "fy": 0.4, "art": "Savitri and Satyavan, Stuart Hardy, c. 1913", "page": "https://commons.wikimedia.org/wiki/File:Savitri_and_Satyavan_2.jpg", "license": "Public domain"},
-  {"text": "Then the sage Narada warned her he would die in one year.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/03.jpg", "fx": 0.5, "fy": 0.45, "art": "Savitri Narad Samvad, Raja Ravi Varma Press, c. 1890s", "page": "https://commons.wikimedia.org/wiki/File:Savitri_Narad_Samvad.jpg", "license": "Public domain"},
-  {"text": "She married him anyway, and on the fated day he collapsed in the forest.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/04.jpg", "fx": 0.45, "fy": 0.55, "art": "Savitri laid down her husband's head, illustration for W. D. Monro, Stories of Indian Gods and Heroes, 1911", "page": "https://commons.wikimedia.org/wiki/File:Savitri_laid_down_her_husband_head.jpg", "license": "Public domain"},
-  {"text": "Yama, the god of death, came with his noose and took his soul.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/05.jpg", "fx": 0.35, "fy": 0.45, "art": "Savitri's defeat of the god of death, Yama, Calcutta Art Studio, c. 1880s", "page": "https://commons.wikimedia.org/wiki/File:Savitri%27s_defeat_of_the_god_of_death,_Yama.jpg", "license": "Public domain"},
-  {"text": "Savitri followed, speaking so wisely that Yama offered her any wish except his life.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/06.jpg", "fx": 0.5, "fy": 0.4, "art": "Yama and Savitri, after a painting by Nandalal Bose, c. 1913", "page": "https://commons.wikimedia.org/wiki/File:Yama_And_Savitri,_from_a_painting_by_Nandalal_Bose.jpg", "license": "Public domain"},
-  {"text": "Her last wish was a hundred sons with Satyavan.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/07.jpg", "fx": 0.5, "fy": 0.45, "art": "Savitri and Satyavan with Yama, Kalighat painting, 19th century (Rijksmuseum)", "page": "https://commons.wikimedia.org/wiki/File:Savitri_en_de_doodsgod_Yama,_RP-T-1993-372.jpg", "license": "CC0"},
-  {"text": "Death had promised her children, so he had to give her husband back.", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/08.jpg", "fx": 0.55, "fy": 0.3, "art": "Yama and Savitri, after a painting by Nandalal Bose, c. 1913", "page": "https://commons.wikimedia.org/wiki/File:Yama_And_Savitri,_from_a_painting_by_Nandalal_Bose.jpg", "license": "Public domain"},
-  {"text": "Was it a clever loophole, or true love beating Death?", "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/09.jpg", "fx": 0.5, "fy": 0.45, "art": "Savitri with her husband, S. N. Das, for Sunity Devee, Nine Ideal Indian Women, c. 1919", "page": "https://commons.wikimedia.org/wiki/File:Savitri_with_her_husband.jpg", "license": "Public domain"}
+  {
+   "text": "A princess argued with Death, and Death lost.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/01.jpg",
+   "fx": 0.55,
+   "fy": 0.45,
+   "art": "Savitri's defeat of the god of death, Yama, Calcutta Art Studio, early 20th century (British Museum)",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri%27s_defeat_of_the_god_of_death,_Yama.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Princess Savitri chose Satyavan, an exiled prince, for her husband.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/02.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "art": "Savitri and Satyavan, E. Stuart Hardy, for Romesh Dutt's Mahabharata, 1899",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri_and_Satyavan_2.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Then the sage Narada warned her he would die in one year.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/03.jpg",
+   "fx": 0.5,
+   "fy": 0.45,
+   "art": "Savitri Narad Samvad, Raja Ravi Varma Press, c. 1900",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri_Narad_Samvad.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "She married him anyway, and on the fated day he collapsed in the forest.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/04.jpg",
+   "fx": 0.45,
+   "fy": 0.55,
+   "art": "Savitri laid down her husband's head, Evelyn Paul, for W. D. Monro, Stories of Indian Gods and Heroes, 1911",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri_laid_down_her_husband_head.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Yama, the god of death, came with his noose and took his soul.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/05.jpg",
+   "fx": 0.35,
+   "fy": 0.45,
+   "art": "Savitri's defeat of the god of death, Yama, Calcutta Art Studio, early 20th century (British Museum)",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri%27s_defeat_of_the_god_of_death,_Yama.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Savitri followed, speaking so wisely that Yama offered her any wish except his life.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/06.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "art": "Yama and Savitri, after a painting by Nandalal Bose, in D. A. Mackenzie, Indian Myth and Legend, 1913",
+   "page": "https://commons.wikimedia.org/wiki/File:Yama_And_Savitri,_from_a_painting_by_Nandalal_Bose.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Her fourth wish was a hundred sons with Satyavan.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/07.jpg",
+   "fx": 0.5,
+   "fy": 0.45,
+   "art": "Savitri and Satyavan with Yama, Kalighat painting, 19th century (Rijksmuseum)",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri_en_de_doodsgod_Yama,_RP-T-1993-372.jpg",
+   "license": "CC0"
+  },
+  {
+   "text": "Death had promised her children, so he had to give her husband back.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/08.jpg",
+   "fx": 0.55,
+   "fy": 0.3,
+   "art": "Yama and Savitri, after a painting by Nandalal Bose, in D. A. Mackenzie, Indian Myth and Legend, 1913",
+   "page": "https://commons.wikimedia.org/wiki/File:Yama_And_Savitri,_from_a_painting_by_Nandalal_Bose.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Was it a clever loophole, or true love beating Death?",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-043/09.jpg",
+   "fx": 0.6,
+   "fy": 0.45,
+   "art": "Savitri with her husband, S. N. Das, for Sunity Devee, Nine Ideal Indian Women, c. 1919",
+   "page": "https://commons.wikimedia.org/wiki/File:Savitri_with_her_husband.jpg",
+   "license": "Public domain"
+  }
  ],
  "ig_caption": "A princess argued with Death, and Death lost.\n\nIn the Mahabharata, Savitri followed Yama, the god of death, and won back her husband with one clever wish.\n\nWas it a clever loophole, or true love beating Death? 👇\nFollow for a new myth every day.\n\n#mythology #mahabharata #savitri #history #hindumythology",
  "fb_desc": "A princess argued with Death, and Death lost.\n\nIn the Mahabharata, Savitri followed Yama, the god of death, and won back her husband with one clever wish.\n\nWas it a clever loophole, or true love beating Death? 👇\nFollow for a new myth every day.\n\n#mythology #mahabharata #savitri #history #hindumythology",
  "comment": "She out-argued the god of death with one wish. Genius lawyer move, or the purest love story ever told?",
  "yt_title": "She Followed Death Himself and Won Her Husband Back #shorts",
  "yt_desc": "Savitri knew her husband would die within a year.\nWhen Death came for him, she followed and talked him into a trap.\nWas it a clever loophole, or true love beating Death?\n\nArt: Calcutta Art Studio, Raja Ravi Varma Press, Nandalal Bose, Kalighat painters, S. N. Das, Stuart Hardy (public domain)\n\n#mythology #mahabharata #savitri #history #hindumythology #shorts",
- "yt_tags": ["savitri", "satyavan", "yama", "god of death", "mahabharata", "hindu mythology", "indian mythology", "mythology", "love story", "ancient india", "myths explained"],
+ "yt_tags": [
+  "savitri",
+  "satyavan",
+  "yama",
+  "god of death",
+  "mahabharata",
+  "hindu mythology",
+  "indian mythology",
+  "mythology",
+  "love story",
+  "ancient india",
+  "myths explained"
+ ],
  "yt_category": "27",
- "sources": ["Mahabharata, Vana Parva 293-299 (Pativrata-mahatmya Parva: Narada's warning, Satyavan's death, Yama's boons), trans. K. M. Ganguli", "https://www.britannica.com/topic/Savitri-Hindu-mythology"]}
+ "sources": [
+  "Mahabharata, Vana Parva 293-299 (Pativrata-mahatmya Parva: Narada's warning, Satyavan's death, Yama's boons), trans. K. M. Ganguli",
+  "https://www.britannica.com/topic/Savitri-Hindu-mythology"
+ ]
+}
