@@ -153,7 +153,12 @@ def run_due(now_ist, max_items=8):
     """Post everything due, oldest first, at most max_items per run (the rest waits for the next run)."""
     items = {i["id"]: i for i in queue()}
     picks = [(items[i], p) for i, p in due(now_ist) if i in items and (items[i].get("drive_id") or os.path.exists(items[i]["path"] or ""))]
-    picks = picks[:max_items]
+    # Items only waiting for YouTube (about 1 upload a day) must not block Instagram/Facebook posts:
+    # take items that still need ig/fb first, then at most 2 that only need yt.
+    st0 = _load(STATE, {})
+    need_other = [(it, p) for it, p in picks if any(q != "yt" and not str(st0.get(it["id"], {}).get(q, "")).startswith("ok:") for q in p)]
+    only_yt = [(it, p) for it, p in picks if (it, p) not in need_other]
+    picks = need_other[:max_items] + only_yt[:2]
     def go():
         try:
             st = _load(STATE, {}); yt_blocked = False
@@ -174,6 +179,7 @@ def run_due(now_ist, max_items=8):
                         msg = str(x); s[p] = "err:" + msg[:200]; log(f"{it['id']} {p} ERROR {msg[:300]}")
                         if p == "yt" and ("quota" in msg.lower() or "exceeded" in msg.lower()): yt_blocked = True
                     json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=0)
+                if all(str(s.get(p, "")).startswith("ok:") for p in plats): _trash_posted(it["id"])
             log("run_due end")
         except Exception: log("CRASH " + traceback.format_exc()[-800:])
     t = threading.Thread(target=go, daemon=True); t.start(); globals()["_t"] = t
@@ -207,6 +213,13 @@ def drive_push_state():
     r, e = run_composio_tool("GOOGLEDRIVE_EDIT_FILE", {"file_id": DRIVE_IDS["post_state.json"],
         "content": open(STATE).read(), "mime_type": "application/json"})
     if e: log("state push ERROR " + str(e)[:200])
+
+def _trash_posted(item_id):
+    """Once a video is posted on all its platforms, move its Drive copy to the trash (the user asked for posted files to be removed)."""
+    k = item_id + ".mp4"
+    if k not in DRIVE_IDS: return
+    r, e = run_composio_tool("GOOGLEDRIVE_TRASH_FILE", {"file_id": DRIVE_IDS[k]})
+    log(f"{item_id} drive trash " + ("ERROR " + str(e)[:150] if e else "ok"))
 
 _queue_local = queue
 def queue():
