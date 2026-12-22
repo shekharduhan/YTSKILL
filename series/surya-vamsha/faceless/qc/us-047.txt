@@ -1,0 +1,5 @@
+duration 35.2s  words 104  whisper-match 92%  timing-fixes 2
+
+SCRIPT: They refused to pay him. So he took their children. In twelve eighty-four, the town of Hamelin, Germany, is overrun with rats. A stranger in a many-colored coat offers to clear them, for a price. He plays his pipe, and every rat follows him into the Weser River. But with the rats gone, the town refuses to pay him. On June twenty-sixth, he returns as a hunter in a strange red hat. He plays again, and one hundred thirty children follow him into a mountain. Hamelin kept its money. It never saw its children again. Was it justice, or a crime worse than theirs?
+
+HEARD:  They refused to pay him, so he took their children. In 1284, the town of Hamelin, Germany, is overrun with rats. A stranger in a many -colored coat offers to clear them, for a price. He plays his pipe, and every rat follows him into the Wesser River. But with the rats gone, the town refuses to pay him. On June 26th, he returns as a hunter in a strange red hat. He plays again, and 130 children follow him into a mountain. Hamelin kept its money. It never saw its children again. Was it justice or a crime worse than theirs?

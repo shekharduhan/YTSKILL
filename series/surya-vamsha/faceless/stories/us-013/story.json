@@ -1,0 +1,113 @@
+{
+ "id": "us-013",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "topic": "Theseus, the Minotaur and the forgotten sail",
+ "scenes": [
+  {
+   "text": "He beat the Minotaur. A forgotten sail killed his father.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/01.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "art": "Theseus Killing the Minotaur, Cima da Conegliano, c. 1505",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Cima_da_Conegliano_-_Theseus_Killing_the_Minotaur_-_Google_Art_Project.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Athens must send seven young men and seven maidens to Crete.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/02.jpg",
+   "fx": 0.45,
+   "fy": 0.5,
+   "art": "Thésée vainqueur du Minotaure, Charles-Édouard Chaise, c. 1791",
+   "page": "https://commons.wikimedia.org/wiki/File:64a_Charles-Edouard_Chaise,_Th%C3%A9s%C3%A9e_vainqueur_du_Minotaure,_vers_1791.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "They are fed to the Minotaur, lost inside an inescapable maze.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/03.jpg",
+   "fx": 0.4,
+   "fy": 0.5,
+   "art": "The Minotaur, George Frederic Watts, 1885",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Frederic_Watts_-_The_Minotaur_-_Google_Art_Project.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Prince Theseus volunteers and promises his father white sails if he survives.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/04.jpg",
+   "fx": 0.5,
+   "fy": 0.47,
+   "art": "Theseus and Aegeus, Campana plaque, Roman, 1st century AD (photo, Louvre)",
+   "page": "https://commons.wikimedia.org/wiki/File:Plaque_d%C3%A9corative,_plaque_Campana_-_Th%C3%A9s%C3%A9e_et_%C3%89g%C3%A9e_-_Mus%C3%A9e_du_Louvre.jpg",
+   "license": "CC0"
+  },
+  {
+   "text": "In Crete, Princess Ariadne secretly gives him a ball of thread.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/05.jpg",
+   "fx": 0.76,
+   "fy": 0.5,
+   "art": "Theseus and the Minotaur (detail), Master of the Campana Cassoni, c. 1510-1515",
+   "page": "https://commons.wikimedia.org/wiki/File:Maestro_dei_cassoni_campana,_teseo_e_il_minotauro,_1510-15_ca._(avignone,_petit_palais)_01FXD.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "He kills the beast and follows the thread back out.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/06.jpg",
+   "fx": 0.45,
+   "fy": 0.5,
+   "art": "Tile Design: Theseus and the Minotaur in the Labyrinth, Edward Burne-Jones, 1861",
+   "page": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_Tile_Design_-_Theseus_and_the_Minotaur_in_the_Labyrinth_-_Google_Art_Project.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Sailing home, he forgets the white sails, and his father sees only black.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/07.jpg",
+   "fx": 0.38,
+   "fy": 0.5,
+   "art": "Theseus and the Minotaur (detail), Master of the Campana Cassoni, c. 1510-1515",
+   "page": "https://commons.wikimedia.org/wiki/File:Maestro_dei_cassoni_campana,_teseo_e_il_minotauro,_1510-15_ca._(avignone,_petit_palais)_01FXD.jpg",
+   "license": "Public domain"
+  },
+  {
+   "text": "Aegeus leaps into the sea that still bears his name, the Aegean.",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/08.jpg",
+   "fx": 0.45,
+   "fy": 0.5,
+   "art": "Theseus and Aegeus (detail, Aegeus), Campana plaque, Roman, 1st century AD (photo, Louvre)",
+   "page": "https://commons.wikimedia.org/wiki/File:Plaque_d%C3%A9corative,_plaque_Campana_-_Th%C3%A9s%C3%A9e_et_%C3%89g%C3%A9e_-_Mus%C3%A9e_du_Louvre.jpg",
+   "license": "CC0"
+  },
+  {
+   "text": "Was it an honest mistake, or did the gods make him forget?",
+   "img": "/home/user/YTSKILL/series/surya-vamsha/faceless/stories/us-013/09.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "art": "Ariadne Watching the Struggle of Theseus with the Minotaur, Henry Fuseli, 1815-1820",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Fuseli_-_Ariadne_Watching_the_Struggle_of_Theseus_with_the_Minotaur_-_Google_Art_Project.jpg",
+   "license": "Public domain"
+  }
+ ],
+ "ig_caption": "He beat the Minotaur. A forgotten sail killed his father.\n\nTheseus escaped the Labyrinth with Ariadne's thread, then forgot the one promise he made to his father.\n\nWas it an honest mistake, or did the gods make him forget? 👇\nFollow for a new myth every day.\n\n#greekmythology #mythology #history #theseus #minotaur",
+ "fb_desc": "He beat the Minotaur. A forgotten sail killed his father.\n\nTheseus escaped the Labyrinth with Ariadne's thread, then forgot the one promise he made to his father.\n\nWas it an honest mistake, or did the gods make him forget? 👇\nFollow for a new myth every day.\n\n#greekmythology #mythology #history #theseus #minotaur",
+ "comment": "He survived the Labyrinth and forgot one sail. Is Theseus to blame for his father's death, or not? 👇",
+ "yt_title": "He Beat the Minotaur, Then One Sail Killed His Father #shorts",
+ "yt_desc": "Theseus entered the Labyrinth, killed the Minotaur and escaped with Ariadne's thread.\nThen he forgot to change his black sails to white.\nHis father Aegeus leapt into the sea that now bears his name.\nHonest mistake, or the will of the gods?\n\nArt: Cima da Conegliano, Charles-Édouard Chaise, G. F. Watts, Master of the Campana Cassoni, Edward Burne-Jones, Henry Fuseli, Roman Campana relief (public domain)\n\n#greekmythology #mythology #history #theseus #minotaur #shorts",
+ "yt_tags": [
+  "theseus",
+  "minotaur",
+  "greek mythology",
+  "labyrinth",
+  "ariadne",
+  "aegeus",
+  "aegean sea",
+  "theseus and the minotaur",
+  "mythology shorts",
+  "greek myths",
+  "ancient greece",
+  "plutarch"
+ ],
+ "yt_category": "27",
+ "sources": [
+  "Plutarch, Life of Theseus 15-22; Catullus 64.202-250; Apollodorus, Epitome 1.7-10; Hyginus, Fabulae 43 (Aegeus casts himself into the sea, hence Aegean)",
+  "https://www.britannica.com/topic/Theseus"
+ ]
+}

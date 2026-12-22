@@ -1,0 +1,15 @@
+E40 production report
+timing plan problems:
+  ! image 37: on screen only 2.4s
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep40.mp4 411.2s narration, 44 shots, video 411.1s
+wrote brand/out/thumbnails/ep40-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E40: 0 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E40 voice: 58 pieces, 0 failed the script check, longest silence 2.0s, loudness spread -1.4/+1.9 dB, speed spread 0.77-1.21x, clipped samples 0
+  ! 1:41.0 silence of 2.0s
+--- verify_video.py
+E40: 44 pictures, 0 mismatches; video 411.14s, narration 411.17s
+--- sync_check.py
+E40 streams: video starts 0.000s lasts 411.08s | audio starts 0.000s lasts 411.14s -> OK
+E40: 58 pieces checked in the video file, 0 out of sync

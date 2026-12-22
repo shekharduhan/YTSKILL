@@ -1,0 +1,15 @@
+E44 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep44.mp4 433.2s narration, 50 shots, video 433.2s
+wrote brand/out/thumbnails/ep44-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E44: 0 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E44 voice: 64 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -2.0/+1.7 dB, speed spread 0.68-1.32x, clipped samples 0
+  no problems found
+--- verify_video.py
+E44: 50 pictures, 0 mismatches; video 433.18s, narration 433.21s
+--- sync_check.py
+E44 streams: video starts 0.000s lasts 433.08s | audio starts 0.000s lasts 433.18s -> MISMATCH
+E44: 64 pieces checked in the video file, 0 out of sync

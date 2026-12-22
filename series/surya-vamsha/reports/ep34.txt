@@ -1,0 +1,15 @@
+E34 production report
+timing plan problems:
+  ! image 42: on screen only 2.2s
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep34.mp4 399.6s narration, 48 shots, video 399.6s
+wrote brand/out/thumbnails/ep34-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E34: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E34 voice: 56 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.4/+1.6 dB, speed spread 0.80-1.33x, clipped samples 0
+  no problems found
+--- verify_video.py
+E34: 48 pictures, 0 mismatches; video 399.60s, narration 399.65s
+--- sync_check.py
+E34 streams: video starts 0.000s lasts 399.48s | audio starts 0.000s lasts 399.60s -> MISMATCH
+E34: 56 pieces checked in the video file, 0 out of sync

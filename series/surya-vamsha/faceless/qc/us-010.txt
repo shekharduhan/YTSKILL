@@ -1,0 +1,5 @@
+duration 33.5s  words 97  whisper-match 100%  timing-fixes 2
+
+SCRIPT: He envied the king, until he looked up. Damocles flattered Dionysius, tyrant of Syracuse, saying no man was happier. So the king offered to let him taste that life. A golden couch, perfumes, handsome servants, and tables loaded with feasts. Then the king hung a sword over his head by a single horse hair. Suddenly the gold, the food, and the servants meant nothing. He begged to leave, saying he no longer wanted to be happy. Power looks like a feast, but the sword never leaves. Would you trade places with the king, or run like Damocles?
+
+HEARD:  He envied the king until he looked up. Damocles flattered Dionysius, tyrant of Syracuse, saying no man was happier. So the king offered to let him taste that life. A golden couch, perfumes, handsome servants and tables loaded with feasts. Then the king hung a sword over his head by a single horse hair. Suddenly the gold, the food and the servants meant nothing. He begged to leave, saying he no longer wanted to be happy. Power looks like a feast, but the sword never leaves. Would you trade places with the king or run like Damocles?

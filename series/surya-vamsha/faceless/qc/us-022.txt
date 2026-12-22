@@ -1,0 +1,5 @@
+duration 34.8s  words 104  whisper-match 100%  timing-fixes 2
+
+SCRIPT: The strongest chain in Norse myth was soft as silk. Loki's son Fenrir was a wolf pup raised by the gods themselves. Only Tyr dared to feed him, and prophecies said he'd harm them. The gods made two huge chains, and Fenrir broke them both. So dwarves made Gleipnir, from a cat's footsteps and a mountain's roots. Fenrir smelled a trick, and demanded a god's hand in his jaws. Tyr gave his right hand, the ribbon held, and Fenrir bit it off. Every god laughed, except Tyr, who lost his hand. Was Tyr a hero, or a traitor to the wolf who trusted him?
+
+HEARD:  The strongest chain in Norse myth was soft as silk. Loki's son Fenrir was a wolf pup raised by the gods themselves. Only Tyr dared to feed him, and prophecies said he'd harm them. The gods made two huge chains, and Fenrir broke them both. So dwarves made Gleipnir from a cat's footsteps and a mountain's roots. Fenrir smelled a trick and demanded a god's hand in his jaws. Tyr gave his right hand, the ribbon held, and Fenrir bit it off. Every god laughed except Tyr, who lost his hand. Was Tyr a hero, or a traitor to the wolf who trusted him?

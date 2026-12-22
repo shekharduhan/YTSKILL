@@ -1,0 +1,5 @@
+duration 35.8s  words 99  whisper-match 96%  timing-fixes 1
+
+SCRIPT: He got exactly what he wished for. That's the curse. King Midas returns Dionysus's lost teacher, Silenus, safe and sound. The grateful god offers him any reward he wants. Midas asks that everything he touches turns to gold. Twigs, stones, apples, all turn gold in his hands. Then his bread turns hard as metal, and his wine flows as liquid gold. Starving in his palace, he begs Dionysus to take the gift back. He washes in the river Pactolus, and its sands still glitter with gold today. Was Midas just greedy, or was the god cruel to grant it?
+
+HEARD:  He got exactly what he wished for. That's the curse. King Midas returns Dionysus' lost teacher, Silenus, safe and sound. The grateful God offers him any reward he wants. Midas asks that everything he touches turns to gold. Twigs, stones, apples all turn gold in his hands. Then his bread turns hard as metal, and his wine flows as liquid gold. Starving in his palace, he begs Dionysus to take the gift back. He washes in the river Pactalis, and its sands still glitter with gold today. Was Midas just greedy, or was the god cruel to granite?

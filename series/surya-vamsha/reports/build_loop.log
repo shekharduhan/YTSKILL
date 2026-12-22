@@ -1,0 +1,1084 @@
+14:02 building E03
+E03 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep03.mp4 415.0s narration, 41 shots, video 415.0s
+wrote brand/out/thumbnails/ep03-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E03: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E03 voice: 56 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.2/+2.5 dB, speed spread 0.68-1.17x, clipped samples 0
+  no problems found
+--- verify_video.py
+E03: 41 pictures, 0 mismatches; video 414.99s, narration 415.03s
+--- sync_check.py
+E03 streams: video starts 0.000s lasts 414.96s | audio starts 0.000s lasts 414.99s -> OK
+  ! 3:07.7 expected: देवता वर दे रहे हैं। जीवन लौटाने का वर। जिस व
+                heard:    देवतावर दे रहे है जिवन देवताव वर दे रहे है  (match 0.43)
+  ! 5:23.1 expected: भागवत कहता है… महर्षि याज्ञवल्क्य की कृपा से 
+                heard:    भागवत कहता है महरशि याद भागवत कहता है महरशि य  (match 0.55)
+E03: 56 pieces checked in the video file, 2 out of sync
+14:27 done E03
+14:27 building E04
+E04 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep04.mp4 393.6s narration, 40 shots, video 393.6s
+wrote brand/out/thumbnails/ep04-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E04 1:13.5 does not match               want: रुकिए।
+                                        said: प्रुकीई
+E04: 1 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E04 voice: 56 pieces, 1 failed the script check, longest silence 1.4s, loudness spread -1.1/+1.6 dB, speed spread 0.76-1.19x, clipped samples 0
+  no problems found
+--- verify_video.py
+! 5:09.1 (start of image 32): looks like image 25 (0.50 vs 0.39)
+  ! 5:15.0 (middle of image 32): looks like image 25 (0.58 vs 0.43)
+E04: 40 pictures, 2 mismatches; video 393.58s, narration 393.61s
+--- sync_check.py
+E04 streams: video starts 0.000s lasts 393.44s | audio starts 0.000s lasts 393.58s -> MISMATCH
+E04: 56 pieces checked in the video file, 0 out of sync
+14:55 done E04
+14:55 building E05
+E05 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep05.mp4 444.6s narration, 41 shots, video 444.6s
+wrote brand/out/thumbnails/ep05-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E05 0:10.9 missing words                want: एक राजा अपने इक्कीस हज़ार पुत्रों को लेकर उसे जगाने गया।
+                                        said: एक राजा अपने 21,000 पुत्रों को लेकर उसे जगाने गया।
+E05 1:18.3 missing words, does not match want: इक्कीस हज़ार में से… तीन।
+                                        said: 21,000 में से 3
+E05 4:47.1 missing words                want: वह आग इक्कीस हज़ार राजकुमारों पर गिरी।
+                                        said: वह आग 21,000 राजकुमारों पर गिरी।
+E05: 3 of 62 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E05 voice: 62 pieces, 3 failed the script check, longest silence 1.6s, loudness spread -1.6/+1.6 dB, speed spread 0.74-1.35x, clipped samples 0
+  ! 1:26.6 speed 1.35x the usual: अब महाभारत की ओर चलते हैं।
+--- verify_video.py
+E05: 41 pictures, 0 mismatches; video 444.59s, narration 444.63s
+--- sync_check.py
+E05 streams: video starts 0.000s lasts 444.44s | audio starts 0.000s lasts 444.59s -> MISMATCH
+  ! 1:18.3 expected: इक्कीस हज़ार में से… तीन।
+                heard:    मे से  (match 0.38)
+E05: 62 pieces checked in the video file, 1 out of sync
+15:22 done E05
+15:22 building E06
+20:47 building E06
+E06 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep06.mp4 410.3s narration, 44 shots, video 410.2s
+wrote brand/out/thumbnails/ep06-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E06: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E06 voice: 56 pieces, 0 failed the script check, longest silence 2.0s, loudness spread -1.4/+2.8 dB, speed spread 0.68-1.19x, clipped samples 0
+  ! 1:45.8 silence of 2.0s
+--- verify_video.py
+E06: 44 pictures, 0 mismatches; video 410.25s, narration 410.28s
+--- sync_check.py
+E06 streams: video starts 0.000s lasts 410.20s | audio starts 0.000s lasts 410.25s -> OK
+E06: 56 pieces checked in the video file, 0 out of sync
+21:16 done E06
+21:16 building E07
+E07 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep07.mp4 410.9s narration, 40 shots, video 410.9s
+wrote brand/out/thumbnails/ep07-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E07: 0 of 59 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E07 voice: 59 pieces, 0 failed the script check, longest silence 1.7s, loudness spread -2.6/+2.1 dB, speed spread 0.78-1.26x, clipped samples 0
+  no problems found
+--- verify_video.py
+E07: 40 pictures, 0 mismatches; video 410.89s, narration 410.93s
+--- sync_check.py
+E07 streams: video starts 0.000s lasts 410.76s | audio starts 0.000s lasts 410.89s -> MISMATCH
+E07: 59 pieces checked in the video file, 0 out of sync
+21:35 done E07
+21:36 building E08
+21:36 building E16
+21:36 building E08
+E16 production report
+timing plan problems:
+  ! image 7: words occur 2 times, using the first: हरिवंश कहता है… सत्यव्रत…
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep16.mp4 405.2s narration, 38 shots, video 405.2s
+wrote brand/out/thumbnails/ep16-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E16 2:25.4 missing words                want: बारह वर्ष। अकाल। भूख। लोग मरने लगे।
+                                        said: 12 वर्ष, अकाल, भूक, लोग मरने लगे।
+E16: 1 of 55 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E16 voice: 55 pieces, 1 failed the script check, longest silence 1.9s, loudness spread -1.4/+1.4 dB, speed spread 0.72-1.27x, clipped samples 0
+  ! 2:10.0 silence of 1.9s
+--- verify_video.py
+E16: 38 pictures, 0 mismatches; video 405.21s, narration 405.24s
+--- sync_check.py
+E16 streams: video starts 0.000s lasts 405.08s | audio starts 0.000s lasts 405.21s -> MISMATCH
+E16: 55 pieces checked in the video file, 0 out of sync
+22:09 done E16
+22:09 building E15
+E08 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep08.mp4 433.7s narration, 41 shots, video 433.6s
+wrote brand/out/thumbnails/ep08-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E08 4:17.4 does not match               want: युद्ध हुआ।
+                                        said: यो धुरूआ
+E08: 1 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E08 voice: 64 pieces, 1 failed the script check, longest silence 1.9s, loudness spread -2.6/+2.0 dB, speed spread 0.79-1.28x, clipped samples 0
+  ! 3:01.2 silence of 1.9s
+--- verify_video.py
+E08: 41 pictures, 0 mismatches; video 433.65s, narration 433.68s
+--- sync_check.py
+E08 streams: video starts 0.000s lasts 433.60s | audio starts 0.000s lasts 433.65s -> OK
+  ! 4:17.4 expected: युद्ध हुआ।
+                heard:    योग धुरुआ  (match 0.44)
+E08: 64 pieces checked in the video file, 1 out of sync
+22:09 done E08
+22:09 building E09
+E09 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep09.mp4 415.8s narration, 39 shots, video 415.8s
+wrote brand/out/thumbnails/ep09-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E09: 0 of 61 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E09 voice: 61 pieces, 0 failed the script check, longest silence 1.9s, loudness spread -1.4/+2.4 dB, speed spread 0.68-1.31x, clipped samples 0
+  ! 2:28.9 silence of 1.9s
+--- verify_video.py
+! 3:01.0 (start of image 18): looks like image 35 (0.78 vs 0.77)
+E09: 39 pictures, 1 mismatches; video 415.76s, narration 415.79s
+--- sync_check.py
+E09 streams: video starts 0.000s lasts 415.72s | audio starts 0.000s lasts 415.76s -> OK
+E09: 61 pieces checked in the video file, 0 out of sync
+22:39 done E09
+22:39 building E10
+E15 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep15.mp4 413.7s narration, 39 shots, video 413.6s
+wrote brand/out/thumbnails/ep15-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E15 3:44.2 missing words, does not match want: "ठहरो!"
+                                        said: परो
+E15: 1 of 62 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E15 voice: 62 pieces, 1 failed the script check, longest silence 2.0s, loudness spread -1.6/+3.1 dB, speed spread 0.65-1.28x, clipped samples 0
+  ! 6:29.9 silence of 2.0s
+--- verify_video.py
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <module>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <genexpr>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+             ~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 32, in main
+    refs[n] = thumb(Image.open(tmp))
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 20, in thumb
+    g = np.asarray(im.convert("L").resize((64, 36), Image.BILINEAR), np.float32)
+                   ~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/site-packages/PIL/Image.py", line 1067, in convert
+    self.load()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/PIL/ImageFile.py", line 422, in load
+    raise OSError(msg)
+OSError: image file is truncated (31 bytes not processed)
+--- sync_check.py
+E15 streams: video starts 0.000s lasts 413.60s | audio starts 0.000s lasts 413.64s -> OK
+  ! 3:44.2 expected: "ठहरो!"
+                heard:    पैरो  (match 0.50)
+E15: 62 pieces checked in the video file, 1 out of sync
+22:43 done E15
+22:43 building E14
+E10 production report
+timing plan problems:
+  ! image 1: words occur 2 times, using the first: पचास राजकुमारियाँ।
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep10.mp4 438.5s narration, 40 shots, video 438.5s
+wrote brand/out/thumbnails/ep10-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E10 3:35.1 missing words, does not match want: भागवत इनका विस्तार से वर्णन करता है। रत्नों से सजे भवन। सुंद
+                                        said: भागवत इनका विस्तार से गर्णन करता है।
+E10: 1 of 60 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E10 voice: 60 pieces, 1 failed the script check, longest silence 1.9s, loudness spread -1.7/+2.5 dB, speed spread 0.67-1.30x, clipped samples 0
+  ! 2:15.0 silence of 1.9s
+--- verify_video.py
+E10: 40 pictures, 0 mismatches; video 438.46s, narration 438.49s
+--- sync_check.py
+E10 streams: video starts 0.000s lasts 438.40s | audio starts 0.000s lasts 438.46s -> OK
+E10: 60 pieces checked in the video file, 0 out of sync
+23:09 done E10
+23:09 building E11
+E14 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep14.mp4 413.0s narration, 38 shots, video 413.0s
+wrote brand/out/thumbnails/ep14-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E14 2:57.6 does not match               want: युद्ध हुआ।
+                                        said: यो धुरूआ
+E14 3:44.5 does not match               want: रावण हँसा।
+                                        said: गावन हसा
+E14: 2 of 59 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E14 voice: 59 pieces, 2 failed the script check, longest silence 1.8s, loudness spread -1.6/+2.7 dB, speed spread 0.77-1.37x, clipped samples 0
+  ! 3:55.9 speed 1.37x the usual: और उसने इक्ष्वाकु वंश का भी अपमान किया।
+--- verify_video.py
+E14: 38 pictures, 0 mismatches; video 413.02s, narration 413.05s
+--- sync_check.py
+E14 streams: video starts 0.000s lasts 412.88s | audio starts 0.000s lasts 413.02s -> MISMATCH
+  ! 2:57.6 expected: युद्ध हुआ।
+                heard:    योग धुरुआ  (match 0.44)
+E14: 59 pieces checked in the video file, 1 out of sync
+23:14 done E14
+23:14 building E13
+E11 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep11.mp4 398.4s narration, 40 shots, video 398.4s
+wrote brand/out/thumbnails/ep11-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E11: 0 of 54 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E11 voice: 54 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.5/+2.9 dB, speed spread 0.74-1.30x, clipped samples 0
+  no problems found
+--- verify_video.py
+E11: 40 pictures, 0 mismatches; video 398.40s, narration 398.45s
+--- sync_check.py
+E11 streams: video starts 0.000s lasts 398.32s | audio starts 0.000s lasts 398.40s -> OK
+E11: 54 pieces checked in the video file, 0 out of sync
+23:34 done E11
+23:34 building E12
+E13 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep13.mp4 414.7s narration, 39 shots, video 414.7s
+wrote brand/out/thumbnails/ep13-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E13 2:07.4 missing words                want: नींद।
+                                        said: निंद
+E13: 1 of 54 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E13 voice: 54 pieces, 1 failed the script check, longest silence 2.0s, loudness spread -1.6/+3.0 dB, speed spread 0.71-1.17x, clipped samples 0
+  ! 6:18.3 silence of 2.0s
+--- verify_video.py
+E13: 39 pictures, 0 mismatches; video 414.69s, narration 414.72s
+--- sync_check.py
+E13 streams: video starts 0.000s lasts 414.60s | audio starts 0.000s lasts 414.69s -> OK
+E13: 54 pieces checked in the video file, 0 out of sync
+23:44 done E13
+E12 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep12.mp4 426.1s narration, 40 shots, video 426.0s
+wrote brand/out/thumbnails/ep12-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E12: 0 of 60 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E12 voice: 60 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -1.6/+1.3 dB, speed spread 0.75-1.22x, clipped samples 0
+  no problems found
+--- verify_video.py
+E12: 40 pictures, 0 mismatches; video 426.04s, narration 426.08s
+--- sync_check.py
+E12 streams: video starts 0.000s lasts 426.00s | audio starts 0.000s lasts 426.04s -> OK
+E12: 60 pieces checked in the video file, 0 out of sync
+00:04 done E12
+02:05 building E20
+02:05 building E17
+12:06 building E17
+12:06 building E20
+12:10 building E21
+12:24 building E22
+E22 production report
+timing plan problems:
+    main(int([a for a in args if a != "--check"][0]), check_only="--check" in args)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/YTSKILL/series/surya-vamsha/audio/ep22.timing.json'
+wrote brand/out/thumbnails/ep22-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/qa_audio.py", line 116, in <module>
+    check(int(e))
+    ~~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/qa_audio.py", line 91, in check
+    timing = json.load(open(base + ".timing.json", encoding="utf-8"))
+                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/YTSKILL/series/surya-vamsha/audio/ep22.timing.json'
+--- voice_report.py
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/voice_report.py", line 85, in <module>
+    ok = all([report(int(e)) for e in sys.argv[1:]])
+              ~~~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/voice_report.py", line 26, in report
+    timing = [x for x in json.load(open(base + ".timing.json", encoding="utf-8"))["items"] if x["kind"] == "text"]
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/YTSKILL/series/surya-vamsha/audio/ep22.timing.json'
+--- verify_video.py
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <module>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <genexpr>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+             ~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 26, in main
+    shots, total, _ = assemble.shot_plan(ep)
+                      ~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/assemble.py", line 46, in shot_plan
+    timing = json.load(open(os.path.join(HERE, "audio", f"ep{ep:02d}.timing.json"), encoding="utf-8"))
+                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/YTSKILL/series/surya-vamsha/audio/ep22.timing.json'
+--- sync_check.py
+/home/user/YTSKILL/series/surya-vamsha/video/ep22.mp4: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 63, in <module>
+    ok = all([check(int(e)) for e in sys.argv[1:]])
+              ~~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 34, in check
+    st = probe(video)
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 21, in probe
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
+                                   "stream=codec_type,start_time,duration", "-of", "json", path])
+  File "/usr/local/lib/python3.13/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,start_time,duration', '-of', 'json', '/home/user/YTSKILL/series/surya-vamsha/video/ep22.mp4']' returned non-zero exit status 1.
+12:24 done E22
+E21 production report
+timing plan problems:
+  none
+subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmpc0awmlwd/c00.mp4', '-i', '/tmp/tmpc0awmlwd/c01.mp4', '-i', '/tmp/tmpc0awmlwd/c02.mp4', '-i', '/tmp/tmpc0awmlwd/c03.mp4', '-i', '/tmp/tmpc0awmlwd/c04.mp4', '-i', '/tmp/tmpc0awmlwd/c05.mp4', '-i', '/tmp/tmpc0awmlwd/c06.mp4', '-i', '/tmp/tmpc0awmlwd/c07.mp4', '-i', '/tmp/tmpc0awmlwd/c08.mp4', '-i', '/tmp/tmpc0awmlwd/c09.mp4', '-i', '/tmp/tmpc0awmlwd/c10.mp4', '-i', '/tmp/tmpc0awmlwd/c11.mp4', '-i', '/tmp/tmpc0awmlwd/c12.mp4', '-i', '/tmp/tmpc0awmlwd/c13.mp4', '-i', '/tmp/tmpc0awmlwd/c14.mp4', '-i', '/tmp/tmpc0awmlwd/c15.mp4', '-i', '/tmp/tmpc0awmlwd/c16.mp4', '-i', '/tmp/tmpc0awmlwd/c17.mp4', '-i', '/tmp/tmpc0awmlwd/c18.mp4', '-i', '/tmp/tmpc0awmlwd/c19.mp4', '-i', '/tmp/tmpc0awmlwd/c20.mp4', '-i', '/tmp/tmpc0awmlwd/c21.mp4', '-i', '/tmp/tmpc0awmlwd/c22.mp4', '-i', '/tmp/tmpc0awmlwd/c23.mp4', '-i', '/tmp/tmpc0awmlwd/c24.mp4', '-i', '/tmp/tmpc0awmlwd/c25.mp4', '-i', '/tmp/tmpc0awmlwd/c26.mp4', '-i', '/tmp/tmpc0awmlwd/c27.mp4', '-i', '/tmp/tmpc0awmlwd/c28.mp4', '-i', '/tmp/tmpc0awmlwd/c29.mp4', '-i', '/tmp/tmpc0awmlwd/c30.mp4', '-i', '/tmp/tmpc0awmlwd/c31.mp4', '-i', '/tmp/tmpc0awmlwd/c32.mp4', '-i', '/tmp/tmpc0awmlwd/c33.mp4', '-i', '/tmp/tmpc0awmlwd/c34.mp4', '-i', '/tmp/tmpc0awmlwd/c35.mp4', '-i', '/tmp/tmpc0awmlwd/c36.mp4', '-i', '/tmp/tmpc0awmlwd/c37.mp4', '-i', '/tmp/tmpc0awmlwd/c38.mp4', '-i', '/tmp/tmpc0awmlwd/c39.mp4', '-i', '/tmp/tmpc0awmlwd/c40.mp4', '-i', '/tmp/tmpc0awmlwd/c41.mp4', '-i', '/tmp/tmpc0awmlwd/c42.mp4', '-filter_complex', '[0:v][1:v]xfade=transition=fade:duration=0.6:offset=11.600[v1];[v1][2:v]xfade=transition=fade:duration=0.6:offset=18.760[v2];[v2][3:v]xfade=transition=fade:duration=0.6:offset=27.120[v3];[v3][4:v]xfade=transition=fade:duration=0.6:offset=31.800[v4];[v4][5:v]xfade=transition=fade:duration=0.6:offset=42.800[v5];[v5][6:v]xfade=transition=fade:duration=0.6:offset=51.000[v6];[v6][7:v]xfade=transition=fade:duration=0.6:offset=56.880[v7];[v7][8:v]xfade=transition=fade:duration=0.6:offset=66.440[v8];[v8][9:v]xfade=transition=fade:duration=0.6:offset=76.560[v9];[v9][10:v]xfade=transition=fade:duration=0.6:offset=89.200[v10];[v10][11:v]xfade=transition=fade:duration=0.6:offset=97.360[v11];[v11][12:v]xfade=transition=fade:duration=0.6:offset=104.080[v12];[v12][13:v]xfade=transition=fade:duration=0.6:offset=114.200[v13];[v13][14:v]xfade=transition=fade:duration=0.6:offset=130.040[v14];[v14][15:v]xfade=transition=fade:duration=0.6:offset=138.400[v15];[v15][16:v]xfade=transition=fade:duration=0.6:offset=144.720[v16];[v16][17:v]xfade=transition=fade:duration=0.6:offset=160.800[v17];[v17][18:v]xfade=transition=fade:duration=0.6:offset=169.120[v18];[v18][19:v]xfade=transition=fade:duration=0.6:offset=173.600[v19];[v19][20:v]xfade=transition=fade:duration=0.6:offset=181.160[v20];[v20][21:v]xfade=transition=fade:duration=0.6:offset=192.600[v21];[v21][22:v]xfade=transition=fade:duration=0.6:offset=199.880[v22];[v22][23:v]xfade=transition=fade:duration=0.6:offset=210.160[v23];[v23][24:v]xfade=transition=fade:duration=0.6:offset=219.840[v24];[v24][25:v]xfade=transition=fade:duration=0.6:offset=226.200[v25];[v25][26:v]xfade=transition=fade:duration=0.6:offset=234.760[v26];[v26][27:v]xfade=transition=fade:duration=0.6:offset=242.640[v27];[v27][28:v]xfade=transition=fade:duration=0.6:offset=250.360[v28];[v28][29:v]xfade=transition=fade:duration=0.6:offset=260.560[v29];[v29][30:v]xfade=transition=fade:duration=0.6:offset=268.000[v30];[v30][31:v]xfade=transition=fade:duration=0.6:offset=281.080[v31];[v31][32:v]xfade=transition=fade:duration=0.6:offset=292.040[v32];[v32][33:v]xfade=transition=fade:duration=0.6:offset=298.560[v33];[v33][34:v]xfade=transition=fade:duration=0.6:offset=309.640[v34];[v34][35:v]xfade=transition=fade:duration=0.6:offset=314.960[v35];[v35][36:v]xfade=transition=fade:duration=0.6:offset=323.000[v36];[v36][37:v]xfade=transition=fade:duration=0.6:offset=331.920[v37];[v37][38:v]xfade=transition=fade:duration=0.6:offset=344.240[v38];[v38][39:v]xfade=transition=fade:duration=0.6:offset=355.960[v39];[v39][40:v]xfade=transition=fade:duration=0.6:offset=366.240[v40];[v40][41:v]xfade=transition=fade:duration=0.6:offset=372.080[v41];[v41][42:v]xfade=transition=fade:duration=0.6:offset=379.280[v42]', '-map', '[v42]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '/tmp/tmpc0awmlwd/silent.mp4']' died with <Signals.SIGKILL: 9>.
+wrote brand/out/thumbnails/ep21-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E21: 0 of 60 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E21 voice: 60 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.4/+2.0 dB, speed spread 0.74-1.36x, clipped samples 0
+  ! 3:53.5 speed 1.36x the usual: प्राण बचाने के लिए।
+--- verify_video.py
+[in#0 @ 0x561248db9dc0] Error opening input: No such file or directory
+Error opening input file /home/user/YTSKILL/series/surya-vamsha/video/ep21.mp4.
+Error opening input files: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <module>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <genexpr>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+             ~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 38, in main
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{at:.2f}", "-i", video, "-frames:v", "1", f],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   check=True)
+                   ^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-loglevel', 'error', '-y', '-ss', '0.90', '-i', '/home/user/YTSKILL/series/surya-vamsha/video/ep21.mp4', '-frames:v', '1', '/tmp/tmp131n9xqv/f.jpg']' returned non-zero exit status 254.
+--- sync_check.py
+/home/user/YTSKILL/series/surya-vamsha/video/ep21.mp4: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 63, in <module>
+    ok = all([check(int(e)) for e in sys.argv[1:]])
+              ~~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 34, in check
+    st = probe(video)
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 21, in probe
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
+                                   "stream=codec_type,start_time,duration", "-of", "json", path])
+  File "/usr/local/lib/python3.13/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,start_time,duration', '-of', 'json', '/home/user/YTSKILL/series/surya-vamsha/video/ep21.mp4']' returned non-zero exit status 1.
+12:37 done E21
+12:48 building E23
+E20 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep20.mp4 392.8s narration, 37 shots, video 392.7s
+wrote brand/out/thumbnails/ep20-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E20: 0 of 57 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E20 voice: 57 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -2.1/+2.2 dB, speed spread 0.77-1.24x, clipped samples 0
+  no problems found
+--- verify_video.py
+E20: 37 pictures, 0 mismatches; video 392.71s, narration 392.75s
+--- sync_check.py
+E20 streams: video starts 0.000s lasts 392.60s | audio starts 0.000s lasts 392.71s -> MISMATCH
+E20: 57 pieces checked in the video file, 0 out of sync
+13:15 done E20
+13:15 building E19
+13:19 building E24
+E17 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep17.mp4 430.0s narration, 39 shots, video 430.0s
+wrote brand/out/thumbnails/ep17-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E17: 0 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E17 voice: 58 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -1.3/+3.5 dB, speed spread 0.69-1.21x, clipped samples 0
+  no problems found
+--- verify_video.py
+E17: 39 pictures, 0 mismatches; video 429.96s, narration 430.00s
+--- sync_check.py
+E17 streams: video starts 0.000s lasts 429.96s | audio starts 0.000s lasts 429.96s -> OK
+E17: 58 pieces checked in the video file, 0 out of sync
+13:26 done E17
+13:26 building E18
+E23 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep23.mp4 441.8s narration, 49 shots, video 441.8s
+wrote brand/out/thumbnails/ep23-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E23: 0 of 59 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E23 voice: 59 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -2.1/+2.6 dB, speed spread 0.62-1.24x, clipped samples 0
+  ! 3:31.6 speed 0.62x the usual: और फिर… वह हुआ।
+--- verify_video.py
+E23: 49 pictures, 0 mismatches; video 441.77s, narration 441.81s
+--- sync_check.py
+E23 streams: video starts 0.000s lasts 441.64s | audio starts 0.000s lasts 441.77s -> MISMATCH
+E23: 59 pieces checked in the video file, 0 out of sync
+13:45 done E23
+13:51 building E25
+E24 production report
+timing plan problems:
+  none
+subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmpgjbnejxj/c00.mp4', '-i', '/tmp/tmpgjbnejxj/c01.mp4', '-i', '/tmp/tmpgjbnejxj/c02.mp4', '-i', '/tmp/tmpgjbnejxj/c03.mp4', '-i', '/tmp/tmpgjbnejxj/c04.mp4', '-i', '/tmp/tmpgjbnejxj/c05.mp4', '-i', '/tmp/tmpgjbnejxj/c06.mp4', '-i', '/tmp/tmpgjbnejxj/c07.mp4', '-i', '/tmp/tmpgjbnejxj/c08.mp4', '-i', '/tmp/tmpgjbnejxj/c09.mp4', '-i', '/tmp/tmpgjbnejxj/c10.mp4', '-i', '/tmp/tmpgjbnejxj/c11.mp4', '-i', '/tmp/tmpgjbnejxj/c12.mp4', '-i', '/tmp/tmpgjbnejxj/c13.mp4', '-i', '/tmp/tmpgjbnejxj/c14.mp4', '-i', '/tmp/tmpgjbnejxj/c15.mp4', '-i', '/tmp/tmpgjbnejxj/c16.mp4', '-i', '/tmp/tmpgjbnejxj/c17.mp4', '-i', '/tmp/tmpgjbnejxj/c18.mp4', '-i', '/tmp/tmpgjbnejxj/c19.mp4', '-i', '/tmp/tmpgjbnejxj/c20.mp4', '-i', '/tmp/tmpgjbnejxj/c21.mp4', '-i', '/tmp/tmpgjbnejxj/c22.mp4', '-i', '/tmp/tmpgjbnejxj/c23.mp4', '-i', '/tmp/tmpgjbnejxj/c24.mp4', '-i', '/tmp/tmpgjbnejxj/c25.mp4', '-i', '/tmp/tmpgjbnejxj/c26.mp4', '-i', '/tmp/tmpgjbnejxj/c27.mp4', '-i', '/tmp/tmpgjbnejxj/c28.mp4', '-i', '/tmp/tmpgjbnejxj/c29.mp4', '-i', '/tmp/tmpgjbnejxj/c30.mp4', '-i', '/tmp/tmpgjbnejxj/c31.mp4', '-i', '/tmp/tmpgjbnejxj/c32.mp4', '-i', '/tmp/tmpgjbnejxj/c33.mp4', '-i', '/tmp/tmpgjbnejxj/c34.mp4', '-i', '/tmp/tmpgjbnejxj/c35.mp4', '-i', '/tmp/tmpgjbnejxj/c36.mp4', '-i', '/tmp/tmpgjbnejxj/c37.mp4', '-i', '/tmp/tmpgjbnejxj/c38.mp4', '-i', '/tmp/tmpgjbnejxj/c39.mp4', '-i', '/tmp/tmpgjbnejxj/c40.mp4', '-i', '/tmp/tmpgjbnejxj/c41.mp4', '-i', '/tmp/tmpgjbnejxj/c42.mp4', '-i', '/tmp/tmpgjbnejxj/c43.mp4', '-i', '/tmp/tmpgjbnejxj/c44.mp4', '-i', '/tmp/tmpgjbnejxj/c45.mp4', '-i', '/tmp/tmpgjbnejxj/c46.mp4', '-i', '/tmp/tmpgjbnejxj/c47.mp4', '-filter_complex', '[0:v][1:v]xfade=transition=fade:duration=0.6:offset=6.840[v1];[v1][2:v]xfade=transition=fade:duration=0.6:offset=15.640[v2];[v2][3:v]xfade=transition=fade:duration=0.6:offset=22.760[v3];[v3][4:v]xfade=transition=fade:duration=0.6:offset=32.480[v4];[v4][5:v]xfade=transition=fade:duration=0.6:offset=38.960[v5];[v5][6:v]xfade=transition=fade:duration=0.6:offset=53.320[v6];[v6][7:v]xfade=transition=fade:duration=0.6:offset=58.200[v7];[v7][8:v]xfade=transition=fade:duration=0.6:offset=70.240[v8];[v8][9:v]xfade=transition=fade:duration=0.6:offset=77.960[v9];[v9][10:v]xfade=transition=fade:duration=0.6:offset=86.760[v10];[v10][11:v]xfade=transition=fade:duration=0.6:offset=95.400[v11];[v11][12:v]xfade=transition=fade:duration=0.6:offset=103.400[v12];[v12][13:v]xfade=transition=fade:duration=0.6:offset=118.520[v13];[v13][14:v]xfade=transition=fade:duration=0.6:offset=126.240[v14];[v14][15:v]xfade=transition=fade:duration=0.6:offset=138.480[v15];[v15][16:v]xfade=transition=fade:duration=0.6:offset=148.360[v16];[v16][17:v]xfade=transition=fade:duration=0.6:offset=152.240[v17];[v17][18:v]xfade=transition=fade:duration=0.6:offset=159.360[v18];[v18][19:v]xfade=transition=fade:duration=0.6:offset=166.120[v19];[v19][20:v]xfade=transition=fade:duration=0.6:offset=172.840[v20];[v20][21:v]xfade=transition=fade:duration=0.6:offset=186.480[v21];[v21][22:v]xfade=transition=fade:duration=0.6:offset=192.440[v22];[v22][23:v]xfade=transition=fade:duration=0.6:offset=197.520[v23];[v23][24:v]xfade=transition=fade:duration=0.6:offset=203.800[v24];[v24][25:v]xfade=transition=fade:duration=0.6:offset=212.400[v25];[v25][26:v]xfade=transition=fade:duration=0.6:offset=221.560[v26];[v26][27:v]xfade=transition=fade:duration=0.6:offset=231.200[v27];[v27][28:v]xfade=transition=fade:duration=0.6:offset=237.600[v28];[v28][29:v]xfade=transition=fade:duration=0.6:offset=244.160[v29];[v29][30:v]xfade=transition=fade:duration=0.6:offset=252.560[v30];[v30][31:v]xfade=transition=fade:duration=0.6:offset=255.280[v31];[v31][32:v]xfade=transition=fade:duration=0.6:offset=265.160[v32];[v32][33:v]xfade=transition=fade:duration=0.6:offset=271.920[v33];[v33][34:v]xfade=transition=fade:duration=0.6:offset=286.840[v34];[v34][35:v]xfade=transition=fade:duration=0.6:offset=292.120[v35];[v35][36:v]xfade=transition=fade:duration=0.6:offset=303.160[v36];[v36][37:v]xfade=transition=fade:duration=0.6:offset=310.080[v37];[v37][38:v]xfade=transition=fade:duration=0.6:offset=324.040[v38];[v38][39:v]xfade=transition=fade:duration=0.6:offset=334.400[v39];[v39][40:v]xfade=transition=fade:duration=0.6:offset=341.240[v40];[v40][41:v]xfade=transition=fade:duration=0.6:offset=351.320[v41];[v41][42:v]xfade=transition=fade:duration=0.6:offset=363.520[v42];[v42][43:v]xfade=transition=fade:duration=0.6:offset=369.400[v43];[v43][44:v]xfade=transition=fade:duration=0.6:offset=382.040[v44];[v44][45:v]xfade=transition=fade:duration=0.6:offset=391.600[v45];[v45][46:v]xfade=transition=fade:duration=0.6:offset=399.760[v46];[v46][47:v]xfade=transition=fade:duration=0.6:offset=407.400[v47]', '-map', '[v47]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '/tmp/tmpgjbnejxj/silent.mp4']' died with <Signals.SIGKILL: 9>.
+wrote brand/out/thumbnails/ep24-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E24 5:08.6 extra words, does not match  want: स्वयं।
+                                        said: स्वायम
+E24: 1 of 62 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E24 voice: 62 pieces, 1 failed the script check, longest silence 1.7s, loudness spread -1.7/+1.6 dB, speed spread 0.55-1.31x, clipped samples 0
+  ! 5:08.6 speed 0.55x the usual: स्वयं।
+--- verify_video.py
+[in#0 @ 0x5603ef00ddc0] Error opening input: No such file or directory
+Error opening input file /home/user/YTSKILL/series/surya-vamsha/video/ep24.mp4.
+Error opening input files: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <module>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <genexpr>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+             ~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 38, in main
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{at:.2f}", "-i", video, "-frames:v", "1", f],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   check=True)
+                   ^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-loglevel', 'error', '-y', '-ss', '0.90', '-i', '/home/user/YTSKILL/series/surya-vamsha/video/ep24.mp4', '-frames:v', '1', '/tmp/tmpbrsdcce3/f.jpg']' returned non-zero exit status 254.
+--- sync_check.py
+/home/user/YTSKILL/series/surya-vamsha/video/ep24.mp4: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 63, in <module>
+    ok = all([check(int(e)) for e in sys.argv[1:]])
+              ~~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 34, in check
+    st = probe(video)
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 21, in probe
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
+                                   "stream=codec_type,start_time,duration", "-of", "json", path])
+  File "/usr/local/lib/python3.13/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,start_time,duration', '-of', 'json', '/home/user/YTSKILL/series/surya-vamsha/video/ep24.mp4']' returned non-zero exit status 1.
+13:55 done E24
+E19 production report
+timing plan problems:
+  none
+subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmp1afr3n9y/c00.mp4', '-i', '/tmp/tmp1afr3n9y/c01.mp4', '-i', '/tmp/tmp1afr3n9y/c02.mp4', '-i', '/tmp/tmp1afr3n9y/c03.mp4', '-i', '/tmp/tmp1afr3n9y/c04.mp4', '-i', '/tmp/tmp1afr3n9y/c05.mp4', '-i', '/tmp/tmp1afr3n9y/c06.mp4', '-i', '/tmp/tmp1afr3n9y/c07.mp4', '-i', '/tmp/tmp1afr3n9y/c08.mp4', '-i', '/tmp/tmp1afr3n9y/c09.mp4', '-i', '/tmp/tmp1afr3n9y/c10.mp4', '-i', '/tmp/tmp1afr3n9y/c11.mp4', '-i', '/tmp/tmp1afr3n9y/c12.mp4', '-i', '/tmp/tmp1afr3n9y/c13.mp4', '-i', '/tmp/tmp1afr3n9y/c14.mp4', '-i', '/tmp/tmp1afr3n9y/c15.mp4', '-i', '/tmp/tmp1afr3n9y/c16.mp4', '-i', '/tmp/tmp1afr3n9y/c17.mp4', '-i', '/tmp/tmp1afr3n9y/c18.mp4', '-i', '/tmp/tmp1afr3n9y/c19.mp4', '-i', '/tmp/tmp1afr3n9y/c20.mp4', '-i', '/tmp/tmp1afr3n9y/c21.mp4', '-i', '/tmp/tmp1afr3n9y/c22.mp4', '-i', '/tmp/tmp1afr3n9y/c23.mp4', '-i', '/tmp/tmp1afr3n9y/c24.mp4', '-i', '/tmp/tmp1afr3n9y/c25.mp4', '-i', '/tmp/tmp1afr3n9y/c26.mp4', '-i', '/tmp/tmp1afr3n9y/c27.mp4', '-i', '/tmp/tmp1afr3n9y/c28.mp4', '-i', '/tmp/tmp1afr3n9y/c29.mp4', '-i', '/tmp/tmp1afr3n9y/c30.mp4', '-i', '/tmp/tmp1afr3n9y/c31.mp4', '-i', '/tmp/tmp1afr3n9y/c32.mp4', '-i', '/tmp/tmp1afr3n9y/c33.mp4', '-i', '/tmp/tmp1afr3n9y/c34.mp4', '-i', '/tmp/tmp1afr3n9y/c35.mp4', '-i', '/tmp/tmp1afr3n9y/c36.mp4', '-i', '/tmp/tmp1afr3n9y/c37.mp4', '-i', '/tmp/tmp1afr3n9y/c38.mp4', '-i', '/tmp/tmp1afr3n9y/c39.mp4', '-i', '/tmp/tmp1afr3n9y/c40.mp4', '-i', '/tmp/tmp1afr3n9y/c41.mp4', '-i', '/tmp/tmp1afr3n9y/c42.mp4', '-filter_complex', '[0:v][1:v]xfade=transition=fade:duration=0.6:offset=5.960[v1];[v1][2:v]xfade=transition=fade:duration=0.6:offset=10.600[v2];[v2][3:v]xfade=transition=fade:duration=0.6:offset=18.600[v3];[v3][4:v]xfade=transition=fade:duration=0.6:offset=25.920[v4];[v4][5:v]xfade=transition=fade:duration=0.6:offset=32.920[v5];[v5][6:v]xfade=transition=fade:duration=0.6:offset=39.480[v6];[v6][7:v]xfade=transition=fade:duration=0.6:offset=50.000[v7];[v7][8:v]xfade=transition=fade:duration=0.6:offset=59.480[v8];[v8][9:v]xfade=transition=fade:duration=0.6:offset=75.840[v9];[v9][10:v]xfade=transition=fade:duration=0.6:offset=90.600[v10];[v10][11:v]xfade=transition=fade:duration=0.6:offset=97.600[v11];[v11][12:v]xfade=transition=fade:duration=0.6:offset=111.320[v12];[v12][13:v]xfade=transition=fade:duration=0.6:offset=119.160[v13];[v13][14:v]xfade=transition=fade:duration=0.6:offset=132.920[v14];[v14][15:v]xfade=transition=fade:duration=0.6:offset=152.240[v15];[v15][16:v]xfade=transition=fade:duration=0.6:offset=161.480[v16];[v16][17:v]xfade=transition=fade:duration=0.6:offset=174.920[v17];[v17][18:v]xfade=transition=fade:duration=0.6:offset=183.160[v18];[v18][19:v]xfade=transition=fade:duration=0.6:offset=190.280[v19];[v19][20:v]xfade=transition=fade:duration=0.6:offset=199.040[v20];[v20][21:v]xfade=transition=fade:duration=0.6:offset=208.040[v21];[v21][22:v]xfade=transition=fade:duration=0.6:offset=219.640[v22];[v22][23:v]xfade=transition=fade:duration=0.6:offset=225.760[v23];[v23][24:v]xfade=transition=fade:duration=0.6:offset=234.960[v24];[v24][25:v]xfade=transition=fade:duration=0.6:offset=251.440[v25];[v25][26:v]xfade=transition=fade:duration=0.6:offset=261.280[v26];[v26][27:v]xfade=transition=fade:duration=0.6:offset=276.040[v27];[v27][28:v]xfade=transition=fade:duration=0.6:offset=285.960[v28];[v28][29:v]xfade=transition=fade:duration=0.6:offset=293.200[v29];[v29][30:v]xfade=transition=fade:duration=0.6:offset=299.120[v30];[v30][31:v]xfade=transition=fade:duration=0.6:offset=315.160[v31];[v31][32:v]xfade=transition=fade:duration=0.6:offset=320.600[v32];[v32][33:v]xfade=transition=fade:duration=0.6:offset=334.760[v33];[v33][34:v]xfade=transition=fade:duration=0.6:offset=340.920[v34];[v34][35:v]xfade=transition=fade:duration=0.6:offset=349.560[v35];[v35][36:v]xfade=transition=fade:duration=0.6:offset=364.000[v36];[v36][37:v]xfade=transition=fade:duration=0.6:offset=375.160[v37];[v37][38:v]xfade=transition=fade:duration=0.6:offset=391.360[v38];[v38][39:v]xfade=transition=fade:duration=0.6:offset=401.400[v39];[v39][40:v]xfade=transition=fade:duration=0.6:offset=415.320[v40];[v40][41:v]xfade=transition=fade:duration=0.6:offset=421.840[v41];[v41][42:v]xfade=transition=fade:duration=0.6:offset=438.200[v42]', '-map', '[v42]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '/tmp/tmp1afr3n9y/silent.mp4']' died with <Signals.SIGKILL: 9>.
+wrote brand/out/thumbnails/ep19-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E19: 0 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E19 voice: 64 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.5 dB, speed spread 0.74-1.32x, clipped samples 0
+  no problems found
+--- verify_video.py
+[in#0 @ 0x55dacf85ddc0] Error opening input: No such file or directory
+Error opening input file /home/user/YTSKILL/series/surya-vamsha/video/ep19.mp4.
+Error opening input files: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <module>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 53, in <genexpr>
+    ok = all(main(int(e)) for e in sys.argv[1:])
+             ~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/verify_video.py", line 38, in main
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{at:.2f}", "-i", video, "-frames:v", "1", f],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   check=True)
+                   ^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-loglevel', 'error', '-y', '-ss', '0.90', '-i', '/home/user/YTSKILL/series/surya-vamsha/video/ep19.mp4', '-frames:v', '1', '/tmp/tmpsu99dsf0/f.jpg']' returned non-zero exit status 254.
+--- sync_check.py
+/home/user/YTSKILL/series/surya-vamsha/video/ep19.mp4: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 63, in <module>
+    ok = all([check(int(e)) for e in sys.argv[1:]])
+              ~~~~~^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 34, in check
+    st = probe(video)
+  File "/home/user/YTSKILL/series/surya-vamsha/sync_check.py", line 21, in probe
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
+                                   "stream=codec_type,start_time,duration", "-of", "json", path])
+  File "/usr/local/lib/python3.13/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,start_time,duration', '-of', 'json', '/home/user/YTSKILL/series/surya-vamsha/video/ep19.mp4']' returned non-zero exit status 1.
+14:10 done E19
+E25 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep25.mp4 456.1s narration, 50 shots, video 456.1s
+wrote brand/out/thumbnails/ep25-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E25: 0 of 63 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E25 voice: 63 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -1.9/+2.0 dB, speed spread 0.76-1.28x, clipped samples 0
+  ! 0:20.8 silence of 1.8s
+--- verify_video.py
+E25: 50 pictures, 0 mismatches; video 456.07s, narration 456.10s
+--- sync_check.py
+E25 streams: video starts 0.000s lasts 456.00s | audio starts 0.000s lasts 456.07s -> OK
+E25: 63 pieces checked in the video file, 0 out of sync
+E18 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep18.mp4 454.3s narration, 45 shots, video 454.2s
+wrote brand/out/thumbnails/ep18-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E18 6:46.2 does not match               want: पर कितना मूल्य चुकाया? वाल्मीकि बताते हैं… इसके बाद विश्वामि
+                                        said: पर कितना मूल्य चुकाया? वालमी की बताते हैं, इसके बाद विश्वा मित्र ने इसे अपने तप में एक बड़
+E18: 1 of 61 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E18 voice: 61 pieces, 1 failed the script check, longest silence 1.8s, loudness spread -1.7/+3.0 dB, speed spread 0.68-1.29x, clipped samples 0
+  no problems found
+--- verify_video.py
+E18: 45 pictures, 0 mismatches; video 454.25s, narration 454.30s
+--- sync_check.py
+E18 streams: video starts 0.000s lasts 454.16s | audio starts 0.000s lasts 454.25s -> OK
+E18: 61 pieces checked in the video file, 0 out of sync
+14:45 building E19
+E19 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep19.mp4 450.2s narration, 43 shots, video 450.2s
+wrote brand/out/thumbnails/ep19-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E19: 0 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E19 voice: 64 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.5 dB, speed spread 0.74-1.32x, clipped samples 0
+  no problems found
+--- verify_video.py
+E19: 43 pictures, 0 mismatches; video 450.18s, narration 450.22s
+--- sync_check.py
+E19 streams: video starts 0.000s lasts 450.16s | audio starts 0.000s lasts 450.18s -> OK
+E19: 64 pieces checked in the video file, 0 out of sync
+15:23 done E19
+15:23 building E21
+00:17 building E21
+E21 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep21.mp4 390.8s narration, 43 shots, video 390.8s
+wrote brand/out/thumbnails/ep21-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E21: 0 of 60 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E21 voice: 60 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.4/+2.0 dB, speed spread 0.74-1.36x, clipped samples 0
+  ! 3:53.5 speed 1.36x the usual: प्राण बचाने के लिए।
+--- verify_video.py
+! 3:31.1 (start of image 24): looks like image 27 (0.70 vs 0.69)
+E21: 43 pictures, 1 mismatches; video 390.77s, narration 390.82s
+--- sync_check.py
+E21 streams: video starts 0.000s lasts 390.76s | audio starts 0.000s lasts 390.77s -> OK
+E21: 60 pieces checked in the video file, 0 out of sync
+00:45 done E21
+00:45 building E22
+E22 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep22.mp4 409.7s narration, 48 shots, video 409.7s
+wrote brand/out/thumbnails/ep22-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E22: 0 of 55 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E22 voice: 55 pieces, 0 failed the script check, longest silence 1.7s, loudness spread -1.5/+1.5 dB, speed spread 0.74-1.15x, clipped samples 0
+  no problems found
+--- verify_video.py
+! 1:41.3 (start of image 14): looks like image 4 (0.62 vs 0.59)
+  ! 2:35.5 (start of image 20): looks like image 13 (0.70 vs 0.64)
+E22: 48 pictures, 2 mismatches; video 409.70s, narration 409.73s
+--- sync_check.py
+E22 streams: video starts 0.000s lasts 409.56s | audio starts 0.000s lasts 409.70s -> MISMATCH
+E22: 55 pieces checked in the video file, 0 out of sync
+01:10 done E22
+01:10 building E24
+E24 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep24.mp4 413.8s narration, 48 shots, video 413.8s
+wrote brand/out/thumbnails/ep24-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E24 5:08.6 extra words, does not match  want: स्वयं।
+                                        said: स्वायम
+E24: 1 of 62 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E24 voice: 62 pieces, 1 failed the script check, longest silence 1.7s, loudness spread -1.7/+1.6 dB, speed spread 0.55-1.31x, clipped samples 0
+  ! 5:08.6 speed 0.55x the usual: स्वयं।
+--- verify_video.py
+E24: 48 pictures, 0 mismatches; video 413.75s, narration 413.78s
+--- sync_check.py
+E24 streams: video starts 0.000s lasts 413.60s | audio starts 0.000s lasts 413.75s -> MISMATCH
+E24: 62 pieces checked in the video file, 0 out of sync
+01:36 done E24
+01:36 building E26
+E26 production report
+timing plan problems:
+  ! image 1: words occur 2 times, using the first: दो ऋषि।
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep26.mp4 443.1s narration, 47 shots, video 443.1s
+wrote brand/out/thumbnails/ep26-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E26 0:00.8 does not match               want: दो ऋषि।
+                                        said: दो रिशी
+E26: 1 of 62 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E26 voice: 62 pieces, 1 failed the script check, longest silence 2.0s, loudness spread -1.8/+2.5 dB, speed spread 0.68-1.40x, clipped samples 0
+  ! 4:30.7 speed 1.40x the usual: अब पीछे मुड़कर देखिए।
+  ! 0:55.0 silence of 2.0s
+--- verify_video.py
+E26: 47 pictures, 0 mismatches; video 443.05s, narration 443.09s
+--- sync_check.py
+E26 streams: video starts 0.000s lasts 442.92s | audio starts 0.000s lasts 443.05s -> MISMATCH
+  ! 0:00.8 expected: दो ऋषि।
+                heard:    दो रिशि  (match 0.57)
+E26: 62 pieces checked in the video file, 1 out of sync
+02:05 done E26
+02:05 building E27
+E27 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep27.mp4 417.6s narration, 47 shots, video 417.5s
+wrote brand/out/thumbnails/ep27-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E27: 0 of 53 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E27 voice: 53 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -1.5/+1.6 dB, speed spread 0.69-1.23x, clipped samples 0
+  no problems found
+--- verify_video.py
+E27: 47 pictures, 0 mismatches; video 417.54s, narration 417.57s
+--- sync_check.py
+E27 streams: video starts 0.000s lasts 417.52s | audio starts 0.000s lasts 417.54s -> OK
+E27: 53 pieces checked in the video file, 0 out of sync
+02:30 done E27
+02:30 building E28
+E28 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep28.mp4 399.8s narration, 46 shots, video 399.8s
+wrote brand/out/thumbnails/ep28-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E28: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E28 voice: 56 pieces, 0 failed the script check, longest silence 1.7s, loudness spread -1.7/+1.6 dB, speed spread 0.59-1.39x, clipped samples 0
+  ! 2:10.4 speed 0.59x the usual: "स" यानी साथ। "गर" यानी विष। सगर।
+  ! 6:34.6 speed 1.39x the usual: उन्होंने उनके सिर मुँडवा दिए।
+--- verify_video.py
+E28: 46 pictures, 0 mismatches; video 399.76s, narration 399.80s
+--- sync_check.py
+E28 streams: video starts 0.000s lasts 399.68s | audio starts 0.000s lasts 399.76s -> OK
+E28: 56 pieces checked in the video file, 0 out of sync
+02:56 done E28
+02:56 building E29
+E29 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep29.mp4 396.7s narration, 47 shots, video 396.6s
+wrote brand/out/thumbnails/ep29-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E29: 0 of 53 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E29 voice: 53 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.9 dB, speed spread 0.63-1.20x, clipped samples 0
+  ! 1:31.8 speed 0.63x the usual: तालजंघ। यवन। शक। हैहय। और बर्बर।
+--- verify_video.py
+E29: 47 pictures, 0 mismatches; video 396.62s, narration 396.67s
+--- sync_check.py
+E29 streams: video starts 0.000s lasts 396.52s | audio starts 0.000s lasts 396.62s -> MISMATCH
+E29: 53 pieces checked in the video file, 0 out of sync
+03:20 done E29
+03:20 building E30
+E30 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep30.mp4 425.3s narration, 50 shots, video 425.3s
+wrote brand/out/thumbnails/ep30-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E30 0:08.8 missing words                want: और दूसरी को… साठ हज़ार पुत्र मिलेंगे।
+                                        said: और दूसरी को 60,000 कुत्र मिलेंगे।
+E30 0:13.4 extra words                  want: आप होतीं… तो क्या चुनतीं?
+                                        said: आप होती ही तो क्या चुनती ही?
+E30 2:20.8 missing words                want: और सुमति ने कहा… "मुझे साठ हज़ार।"
+                                        said: और सुमती ने कहा मुझे 60,000
+E30 5:12.9 missing words                want: और साठ हज़ार राजकुमार… चारों दिशाओं में निकल पड़े।
+                                        said: और 60,000 राजकुमार चारों दिशाओं में निकल पड़े।
+E30: 4 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E30 voice: 64 pieces, 4 failed the script check, longest silence 1.8s, loudness spread -2.5/+2.4 dB, speed spread 0.77-1.36x, clipped samples 0
+  ! 6:38.7 speed 1.36x the usual: और उन्होंने खोदना शुरू किया।
+--- verify_video.py
+E30: 50 pictures, 0 mismatches; video 425.29s, narration 425.33s
+--- sync_check.py
+E30 streams: video starts 0.000s lasts 425.28s | audio starts 0.000s lasts 425.29s -> OK
+E30: 64 pieces checked in the video file, 0 out of sync
+03:49 done E30
+03:49 building E31
+E31 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep31.mp4 437.0s narration, 50 shots, video 436.9s
+wrote brand/out/thumbnails/ep31-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E31 0:13.6 missing words                want: और अगले ही क्षण… साठ हज़ार राजकुमार… राख हो गए।
+                                        said: और अगले ही ख्षण 60,000 राजकुमार राख हो गए।
+E31: 1 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E31 voice: 58 pieces, 1 failed the script check, longest silence 1.6s, loudness spread -2.4/+2.7 dB, speed spread 0.65-1.51x, clipped samples 0
+  ! 3:07.9 speed 0.65x the usual: और फिर… वह हुआ।
+  ! 4:13.5 speed 1.51x the usual: अब इसे वाल्मीकि से तुलना कीजिए।
+--- verify_video.py
+E31: 50 pictures, 0 mismatches; video 436.95s, narration 436.98s
+--- sync_check.py
+E31 streams: video starts 0.000s lasts 436.92s | audio starts 0.000s lasts 436.95s -> OK
+E31: 58 pieces checked in the video file, 0 out of sync
+04:16 done E31
+04:16 building E32
+E32 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep32.mp4 442.6s narration, 48 shots, video 442.6s
+wrote brand/out/thumbnails/ep32-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E32: 0 of 59 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E32 voice: 59 pieces, 0 failed the script check, longest silence 1.9s, loudness spread -1.7/+2.2 dB, speed spread 0.75-1.56x, clipped samples 0
+  ! 4:35.6 speed 1.56x the usual: अब वाल्मीकि से तुलना कीजिए।
+  ! 5:51.7 silence of 1.9s
+--- verify_video.py
+E32: 48 pictures, 0 mismatches; video 442.60s, narration 442.64s
+--- sync_check.py
+E32 streams: video starts 0.000s lasts 442.60s | audio starts 0.000s lasts 442.60s -> OK
+E32: 59 pieces checked in the video file, 0 out of sync
+04:44 done E32
+04:44 building E33
+14:48 building E30
+E30 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep30.mp4 426.0s narration, 50 shots, video 425.9s
+wrote brand/out/thumbnails/ep30-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E30 0:08.8 missing words                want: और दूसरी को… साठ हज़ार पुत्र मिलेंगे।
+                                        said: और दूसरी को 60,000 पुत्र मिलेंगे
+E30 0:14.1 extra words                  want: आप होतीं… तो क्या चुनतीं?
+                                        said: आप होती ही तो क्या चुनती ही?
+E30 2:21.5 missing words                want: और सुमति ने कहा… "मुझे साठ हज़ार।"
+                                        said: और सुमती ने कहा मुझे 60,000
+E30 5:13.6 missing words                want: और साठ हज़ार राजकुमार… चारों दिशाओं में निकल पड़े।
+                                        said: और 60,000 राजकुमार चारों दिशाओं में निकल पड़े।
+E30: 4 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E30 voice: 64 pieces, 4 failed the script check, longest silence 1.8s, loudness spread -2.5/+2.4 dB, speed spread 0.78-1.38x, clipped samples 0
+  ! 6:39.4 speed 1.38x the usual: और उन्होंने खोदना शुरू किया।
+--- verify_video.py
+E30: 50 pictures, 0 mismatches; video 425.95s, narration 425.98s
+--- sync_check.py
+E30 streams: video starts 0.000s lasts 425.80s | audio starts 0.000s lasts 425.95s -> MISMATCH
+E30: 64 pieces checked in the video file, 0 out of sync
+15:21 done E30
+15:21 building E33
+E33 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep33.mp4 432.4s narration, 47 shots, video 432.3s
+wrote brand/out/thumbnails/ep33-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E33: 0 of 59 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E33 voice: 59 pieces, 0 failed the script check, longest silence 1.7s, loudness spread -3.7/+2.4 dB, speed spread 0.74-1.29x, clipped samples 0
+  no problems found
+--- verify_video.py
+E33: 47 pictures, 0 mismatches; video 432.31s, narration 432.35s
+--- sync_check.py
+E33 streams: video starts 0.000s lasts 432.24s | audio starts 0.000s lasts 432.31s -> OK
+E33: 59 pieces checked in the video file, 0 out of sync
+15:54 done E33
+15:54 building E34
+E34 production report
+timing plan problems:
+  ! image 42: on screen only 2.2s
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep34.mp4 399.6s narration, 48 shots, video 399.6s
+wrote brand/out/thumbnails/ep34-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E34: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E34 voice: 56 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.4/+1.6 dB, speed spread 0.80-1.33x, clipped samples 0
+  no problems found
+--- verify_video.py
+E34: 48 pictures, 0 mismatches; video 399.60s, narration 399.65s
+--- sync_check.py
+E34 streams: video starts 0.000s lasts 399.48s | audio starts 0.000s lasts 399.60s -> MISMATCH
+E34: 56 pieces checked in the video file, 0 out of sync
+16:24 done E34
+16:24 building E35
+E35 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep35.mp4 394.3s narration, 46 shots, video 394.3s
+wrote brand/out/thumbnails/ep35-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E35: 0 of 53 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E35 voice: 53 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.9 dB, speed spread 0.76-1.17x, clipped samples 0
+  no problems found
+--- verify_video.py
+E35: 46 pictures, 0 mismatches; video 394.28s, narration 394.32s
+--- sync_check.py
+E35 streams: video starts 0.000s lasts 394.20s | audio starts 0.000s lasts 394.28s -> OK
+E35: 53 pieces checked in the video file, 0 out of sync
+16:49 done E35
+16:49 building E36
+E36 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep36.mp4 410.6s narration, 47 shots, video 410.6s
+wrote brand/out/thumbnails/ep36-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E36: 0 of 53 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E36 voice: 53 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.1/+1.2 dB, speed spread 0.81-1.21x, clipped samples 0
+  no problems found
+--- verify_video.py
+E36: 47 pictures, 0 mismatches; video 410.61s, narration 410.64s
+--- sync_check.py
+E36 streams: video starts 0.000s lasts 410.48s | audio starts 0.000s lasts 410.61s -> MISMATCH
+E36: 53 pieces checked in the video file, 0 out of sync
+17:10 done E36
+17:10 building E37
+E37 production report
+timing plan problems:
+  ! image 29: on screen only 2.3s
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep37.mp4 430.7s narration, 46 shots, video 430.7s
+wrote brand/out/thumbnails/ep37-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E37: 0 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E37 voice: 58 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -2.3/+3.0 dB, speed spread 0.74-1.32x, clipped samples 0
+  no problems found
+--- verify_video.py
+E37: 46 pictures, 0 mismatches; video 430.66s, narration 430.71s
+--- sync_check.py
+E37 streams: video starts 0.000s lasts 430.64s | audio starts 0.000s lasts 430.66s -> OK
+E37: 58 pieces checked in the video file, 0 out of sync
+17:34 done E37
+17:34 building E38
+E38 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep38.mp4 433.7s narration, 46 shots, video 433.7s
+wrote brand/out/thumbnails/ep38-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E38: 0 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E38 voice: 58 pieces, 0 failed the script check, longest silence 1.9s, loudness spread -2.6/+2.3 dB, speed spread 0.55-1.15x, clipped samples 0
+  ! 0:45.3 speed 0.55x the usual: आज… मुक्ति।
+  ! 5:40.7 silence of 1.9s
+--- verify_video.py
+E38: 46 pictures, 0 mismatches; video 433.67s, narration 433.71s
+--- sync_check.py
+E38 streams: video starts 0.000s lasts 433.52s | audio starts 0.000s lasts 433.67s -> MISMATCH
+E38: 58 pieces checked in the video file, 0 out of sync
+17:56 done E38
+17:56 building E39
+E39 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep39.mp4 430.8s narration, 49 shots, video 430.7s
+wrote brand/out/thumbnails/ep39-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E39: 0 of 57 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E39 voice: 57 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.6/+1.6 dB, speed spread 0.77-1.21x, clipped samples 0
+  no problems found
+--- verify_video.py
+E39: 49 pictures, 0 mismatches; video 430.74s, narration 430.79s
+--- sync_check.py
+E39 streams: video starts 0.000s lasts 430.64s | audio starts 0.000s lasts 430.74s -> MISMATCH
+E39: 57 pieces checked in the video file, 0 out of sync
+18:19 done E39
+18:19 building E40
+E40 production report
+timing plan problems:
+  ! image 37: on screen only 2.4s
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep40.mp4 411.2s narration, 44 shots, video 411.1s
+wrote brand/out/thumbnails/ep40-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E40: 0 of 58 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E40 voice: 58 pieces, 0 failed the script check, longest silence 2.0s, loudness spread -1.4/+1.9 dB, speed spread 0.77-1.21x, clipped samples 0
+  ! 1:41.0 silence of 2.0s
+--- verify_video.py
+E40: 44 pictures, 0 mismatches; video 411.14s, narration 411.17s
+--- sync_check.py
+E40 streams: video starts 0.000s lasts 411.08s | audio starts 0.000s lasts 411.14s -> OK
+E40: 58 pieces checked in the video file, 0 out of sync
+18:42 done E40
+18:42 building E41
+E41 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep41.mp4 458.8s narration, 48 shots, video 458.7s
+wrote brand/out/thumbnails/ep41-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E41 0:13.3 missing words, does not match want: यानी… अड़तालीस मिनट।
+                                        said: यानि 48 मिनट
+E41 3:12.6 missing words                want: एक मुहूर्त। लगभग अड़तालीस मिनट।
+                                        said: एक मुहूर्त, लगभग 48 मिनिट
+E41 5:02.4 missing words                want: अड़तालीस मिनट। एक पूरा जीवन… और फिर मुक्ति।
+                                        said: 48 मिनिट, एक पूरा जीवन, और फिर मुक्ति.
+E41 7:20.5 missing words, does not match want: …रघु।
+                                        said: रखु
+E41: 4 of 66 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E41 voice: 66 pieces, 4 failed the script check, longest silence 1.4s, loudness spread -1.9/+2.1 dB, speed spread 0.68-1.34x, clipped samples 0
+  no problems found
+--- verify_video.py
+E41: 48 pictures, 0 mismatches; video 458.72s, narration 458.76s
+--- sync_check.py
+E41 streams: video starts 0.000s lasts 458.60s | audio starts 0.000s lasts 458.72s -> MISMATCH
+  ! 7:20.5 expected: …रघु।
+                heard:    जड कु  (match 0.00)
+E41: 66 pieces checked in the video file, 1 out of sync
+19:04 done E41
+19:04 building E42
+E42 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep42.mp4 414.4s narration, 46 shots, video 414.4s
+wrote brand/out/thumbnails/ep42-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E42: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E42 voice: 56 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -2.6/+2.0 dB, speed spread 0.66-1.26x, clipped samples 0
+  no problems found
+--- verify_video.py
+E42: 46 pictures, 0 mismatches; video 414.36s, narration 414.41s
+--- sync_check.py
+E42 streams: video starts 0.000s lasts 414.36s | audio starts 0.000s lasts 414.36s -> OK
+E42: 56 pieces checked in the video file, 0 out of sync
+19:26 done E42
+19:26 building E43
+E43 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep43.mp4 404.1s narration, 47 shots, video 404.0s
+wrote brand/out/thumbnails/ep43-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E43: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E43 voice: 56 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -1.9/+1.9 dB, speed spread 0.72-1.29x, clipped samples 0
+  no problems found
+--- verify_video.py
+E43: 47 pictures, 0 mismatches; video 404.01s, narration 404.06s
+--- sync_check.py
+E43 streams: video starts 0.000s lasts 403.88s | audio starts 0.000s lasts 404.01s -> MISMATCH
+E43: 56 pieces checked in the video file, 0 out of sync
+19:48 done E43
+19:48 building E44
+E44 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep44.mp4 433.2s narration, 50 shots, video 433.2s
+wrote brand/out/thumbnails/ep44-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E44: 0 of 64 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E44 voice: 64 pieces, 0 failed the script check, longest silence 1.8s, loudness spread -2.0/+1.7 dB, speed spread 0.68-1.32x, clipped samples 0
+  no problems found
+--- verify_video.py
+E44: 50 pictures, 0 mismatches; video 433.18s, narration 433.21s
+--- sync_check.py
+E44 streams: video starts 0.000s lasts 433.08s | audio starts 0.000s lasts 433.18s -> MISMATCH
+E44: 64 pieces checked in the video file, 0 out of sync
+20:12 done E44
+20:12 building E45
+E45 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep45.mp4 410.1s narration, 46 shots, video 410.0s
+wrote brand/out/thumbnails/ep45-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E45: 0 of 51 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E45 voice: 51 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -1.9/+1.6 dB, speed spread 0.75-1.30x, clipped samples 0
+  no problems found
+--- verify_video.py
+E45: 46 pictures, 0 mismatches; video 410.03s, narration 410.07s
+--- sync_check.py
+E45 streams: video starts 0.000s lasts 409.92s | audio starts 0.000s lasts 410.03s -> MISMATCH
+E45: 51 pieces checked in the video file, 0 out of sync
+20:33 done E45
+20:33 building E46
+E46 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep46.mp4 407.4s narration, 46 shots, video 407.4s
+wrote brand/out/thumbnails/ep46-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E46 2:59.8 does not match               want: और कौत्स… समझ गए।
+                                        said: और कोट्स, समाजगे!
+E46: 1 of 61 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E46 voice: 61 pieces, 1 failed the script check, longest silence 2.0s, loudness spread -1.9/+2.3 dB, speed spread 0.60-1.30x, clipped samples 0
+  ! 2:59.8 speed 0.60x the usual: और कौत्स… समझ गए।
+  ! 2:43.4 silence of 2.0s
+--- verify_video.py
+E46: 46 pictures, 0 mismatches; video 407.40s, narration 407.43s
+--- sync_check.py
+E46 streams: video starts 0.000s lasts 407.36s | audio starts 0.000s lasts 407.40s -> OK
+E46: 61 pieces checked in the video file, 0 out of sync
+20:54 done E46

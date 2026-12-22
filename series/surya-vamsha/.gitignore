@@ -1,0 +1,20 @@
+# Local secrets written by `elevenlabs onboard`
+/.env.local
+.env.local
+video/
+*.new
+youtube-upload-*.zip
+reels/**/*.mp4
+reels/**/.*.ass
+reports/reels.log
+reels-zips/
+reels/
+shorts/out/
+shorts/cache/
+shorts/sample/
+temples/out/
+temples/cache/
+temples/voice/
+reports/temple_reels.log
+temples/zips/
+reports/temple_reels2.log

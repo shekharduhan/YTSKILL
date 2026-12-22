@@ -1,0 +1,15 @@
+E42 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep42.mp4 414.4s narration, 46 shots, video 414.4s
+wrote brand/out/thumbnails/ep42-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E42: 0 of 56 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E42 voice: 56 pieces, 0 failed the script check, longest silence 1.4s, loudness spread -2.6/+2.0 dB, speed spread 0.66-1.26x, clipped samples 0
+  no problems found
+--- verify_video.py
+E42: 46 pictures, 0 mismatches; video 414.36s, narration 414.41s
+--- sync_check.py
+E42 streams: video starts 0.000s lasts 414.36s | audio starts 0.000s lasts 414.36s -> OK
+E42: 56 pieces checked in the video file, 0 out of sync

@@ -1,0 +1,5 @@
+duration 34.5s  words 100  whisper-match 97%  timing-fixes 1
+
+SCRIPT: Pirates kidnapped him. He told them to raise his ransom. Young Julius Caesar is captured by pirates in the Aegean Sea. They demand twenty talents of silver for his release. Caesar laughs and tells them he is worth at least fifty. For thirty-eight days, he treats his captors like his own bodyguards. He reads them his poems, and promises to come back and crucify them. Once freed, he raises a fleet, hunts them down, and keeps his word. They thought his threat was a joke. It was a promise. Was he a man of honor, or something far more dangerous?
+
+HEARD:  Pirates kidnapped him. He told them to raise his ransom. Young Julius Caesar is captured by pirates in the Aegean Sea. They demand 20 talents of silver for his release. Caesar laughs and tells them he is worth at least 50. For 38 days, he treats his captors like his own bodyguards. He reads them his poems and promises to come back and crucify them. Once freed, he raises a fleet, hunts them down, and keeps his word. They thought his threat was a joke. It was a promise. Was he a man of honor or something far more dangerous?

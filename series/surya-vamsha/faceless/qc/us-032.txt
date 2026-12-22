@@ -1,0 +1,5 @@
+duration 34.2s  words 105  whisper-match 97%  timing-fixes 2
+
+SCRIPT: He ordered the sea to stop, hoping it would fail. Canute, king of England, Denmark and Norway, sets his throne on the beach. He orders the rising tide not to wet his feet or robes. The sea ignores him and soaks his feet and legs. Canute jumps back and declares the power of kings empty and worthless. Only God is truly king, he says, for the sea obeys Him. He hangs his golden crown on a crucifix and never wears it again. A thousand years later, we use his name for the arrogance he mocked. Was Canute truly humble, or just putting on a show?
+
+HEARD:  He ordered the sea to stop, hoping it would fail. Kanut, king of England, Denmark, and Norway, sets his throne on the beach. He orders the rising tide not to wet his feet or robes. The sea ignores him and soaks his feet and legs. Kanut jumps back and declares the power of kings empty and worthless. Only God is truly king, he says, for the sea obeys him. He hangs his golden crown on a crucifix and never wears it again. A thousand years later, we use his name for the arrogance he mocked. Was Kanut truly humble or just putting on a show?

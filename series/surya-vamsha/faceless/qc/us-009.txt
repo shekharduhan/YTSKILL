@@ -1,0 +1,5 @@
+duration 33.9s  words 104  whisper-match 100%  timing-fixes 3
+
+SCRIPT: He stands in water, yet he is dying of thirst. He is Tantalus, a son of Zeus, invited to dine with the gods. He stole their nectar and ambrosia to share with his mortal friends. Worse, he served them his own son, to test if they would notice. So Zeus cast him into the underworld, chin deep in a pool. When he bends to drink, the water vanishes into the ground. When he reaches for the fruit, the wind tosses it to the clouds. So close, forever out of reach, his name became our word tantalize. Was his punishment fair, or far too cruel?
+
+HEARD:  He stands in water, yet he is dying of thirst. He is Tantalus, a son of Zeus, invited to dine with the gods. He stole their nectar and ambrosia to share with his mortal friends. Worse, he served them his own son, to test if they would notice. So Zeus cast him into the underworld, chin deep in a pool. When he bends to drink, the water vanishes into the ground. When he reaches for the fruit, the wind tosses it to the clouds. So close, forever out of reach, his name became our word tantalize. Was his punishment fair, or far too cruel?

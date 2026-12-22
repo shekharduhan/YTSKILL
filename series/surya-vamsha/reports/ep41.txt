@@ -1,0 +1,25 @@
+E41 production report
+timing plan problems:
+  none
+wrote /home/user/YTSKILL/series/surya-vamsha/video/ep41.mp4 458.8s narration, 48 shots, video 458.7s
+wrote brand/out/thumbnails/ep41-thumbnail-1280x720.jpg (1280, 720)
+--- qa_audio.py
+E41 0:13.3 missing words, does not match want: यानी… अड़तालीस मिनट।
+                                        said: यानि 48 मिनट
+E41 3:12.6 missing words                want: एक मुहूर्त। लगभग अड़तालीस मिनट।
+                                        said: एक मुहूर्त, लगभग 48 मिनिट
+E41 5:02.4 missing words                want: अड़तालीस मिनट। एक पूरा जीवन… और फिर मुक्ति।
+                                        said: 48 मिनिट, एक पूरा जीवन, और फिर मुक्ति.
+E41 7:20.5 missing words, does not match want: …रघु।
+                                        said: रखु
+E41: 4 of 66 pieces flagged; longest pause between pieces 1.2 s
+--- voice_report.py
+E41 voice: 66 pieces, 4 failed the script check, longest silence 1.4s, loudness spread -1.9/+2.1 dB, speed spread 0.68-1.34x, clipped samples 0
+  no problems found
+--- verify_video.py
+E41: 48 pictures, 0 mismatches; video 458.72s, narration 458.76s
+--- sync_check.py
+E41 streams: video starts 0.000s lasts 458.60s | audio starts 0.000s lasts 458.72s -> MISMATCH
+  ! 7:20.5 expected: …रघु।
+                heard:    जड कु  (match 0.00)
+E41: 66 pieces checked in the video file, 1 out of sync

@@ -1,0 +1,5 @@
+duration 32.1s  words 104  whisper-match 100%  timing-fixes 2
+
+SCRIPT: The king of the gods gave away his own eye. Odin rules Asgard, but he craves one thing more than power: wisdom. Beneath one root of Yggdrasil, the world tree, lies a hidden well. Its keeper, Mimir, is full of wisdom because he drinks from it. Odin asks for one drink, but the price is steep: an eye. So Odin gives up his eye and leaves it in the well. He drinks deep, while his eye stays hidden in Mimir's well. The god who wanted to see everything now sees with only one. Was wisdom worth an eye, or did Odin pay too much?
+
+HEARD:  The king of the gods gave away his own eye. Odin rules Asgard, but he craves one thing more than power, wisdom. Beneath one root of Yggdrasil, the world tree, lies a hidden well. Its keeper, Mimir, is full of wisdom because he drinks from it. Odin asks for one drink, but the price is steep, an eye. So Odin gives up his eye and leaves it in the well. He drinks deep, while his eye stays hidden in Mimir's well. The god who wanted to see everything now sees with only one. Was wisdom worth an eye or did Odin pay too much?

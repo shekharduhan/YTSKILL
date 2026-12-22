@@ -1,0 +1,252 @@
+[1/60] एक देवता… पाँच बार एक राजा के द्वार पर आए।
+   take 0: ratio 1.0 sim 1.0 ok
+[2/60] हर बार राजा ने कहा… "थोड़ा और समय।"
+   take 0: ratio 0.97 sim 0.98 ok
+[3/60] और हर बार… देवता मान गए।
+   take 0: ratio 1.0 sim 1.0 ok
+[4/60] पर छठी बार… देवता नहीं आए। और जो आया… वह उससे भी भ
+   take 0: ratio 1.0 sim 0.95 ok
+[5/60] पिछले एपिसोड में… हरिश्चंद्र ने वरुण को वचन दिया थ
+   take 0: ratio 0.99 sim 0.93 ok
+[6/60] पुत्र मिला… रोहित। और वरुण आए अपना भाग लेने।
+   take 0: ratio 0.95 sim 0.9 ok
+[7/60] आज… वे पाँच बहाने। भागवत उन्हें एक-एक करके गिनाता 
+   take 0: ratio 0.97 sim 0.95 cut off at end
+   take 1: ratio 0.97 sim 0.96 ok
+[8/60] वरुण आए। "राजन्… पुत्र हो गया। अब यज्ञ करो।"
+   take 0: ratio 0.95 sim 0.84 ok
+[9/60] हरिश्चंद्र ने कहा…
+   take 0: ratio 1.0 sim 1.0 ok
+[10/60] "हे प्रभु… यज्ञ का पशु दस दिन के बाद ही शुद्ध होता
+   take 0: ratio 1.01 sim 0.94 ok
+[11/60] ध्यान दीजिए… वे "पशु" शब्द का प्रयोग कर रहे हैं। अ
+   take 0: ratio 0.98 sim 0.95 ok
+[12/60] वरुण ने कहा… "ठीक है।" और लौट गए।
+   take 0: ratio 0.97 sim 0.95 ok
+[13/60] पहला बहाना हमेशा सबसे आसान होता है… क्योंकि वह सच 
+   take 0: ratio 1.0 sim 0.98 cut off at end
+   take 1: ratio 0.98 sim 0.97 ok
+[14/60] दस दिन बीते। वरुण फिर आए।
+   take 0: ratio 0.88 sim 0.85 ok
+[15/60] हरिश्चंद्र ने कहा… "पशु तब यज्ञ के योग्य होता है… 
+   take 0: ratio 1.03 sim 0.95 ok
+[16/60] वरुण ने फिर कहा… "ठीक है।"
+   take 0: ratio 1.0 sim 0.91 ok
+[17/60] अब सोचिए उस पिता को। हर माता-पिता अपने बच्चे का पह
+   take 0: ratio 0.98 sim 0.97 ok
+[18/60] और हरिश्चंद्र? उस पहले दाँत का अर्थ था… वरुण फिर आ
+   take 0: ratio 1.0 sim 0.98 cut off at end
+   take 1: ratio 1.0 sim 0.94 ok
+[19/60] दाँत निकल आए। वरुण आए।
+   take 0: ratio 0.9 sim 0.9 ok
+[20/60] हरिश्चंद्र ने कहा… "जब इसके दाँत गिर जाएँ… तब।"
+   take 0: ratio 1.0 sim 1.0 ok
+[21/60] वरुण फिर मान गए।
+   take 0: ratio 1.0 sim 0.94 ok
+[22/60] और अब बालक बड़ा हो रहा था। चलता था। बोलता था। पिता
+   take 0: ratio 0.94 sim 0.97 ok
+[23/60] हर दिन… उस पिता का प्रेम बढ़ रहा था। और हर दिन… वह
+   take 0: ratio 0.99 sim 0.98 ok
+[24/60] आप सोचिए… क्या हरिश्चंद्र को पता था कि वे केवल समय
+   take 0: ratio 1.03 sim 0.97 ok
+[25/60] टालने से वचन छोटा नहीं होता… केवल उसे निभाना कठिन 
+   take 0: ratio 0.98 sim 0.99 ok
+[26/60] दाँत गिर गए। वरुण आए।
+   take 0: ratio 0.9 sim 0.79 ok
+[27/60] और हरिश्चंद्र ने कहा… "जब नए दाँत आ जाएँ।"
+   take 0: ratio 1.0 sim 1.0 ok
+[28/60] अब बहाने पतले होते जा रहे थे। और दोनों यह जानते थे
+   take 0: ratio 0.98 sim 0.99 ok
+[29/60] वरुण ने फिर कहा… "ठीक है।"
+[30/60] ऐतरेय ब्राह्मण में भी यही क्रम है। वहाँ हर बार हरि
+   take 0: ratio 0.98 sim 0.95 cut off at end
+   take 1: ratio 0.98 sim 0.96 ok
+[31/60] नए दाँत आए। वरुण आए।
+   take 0: ratio 1.0 sim 0.74 ok
+[32/60] और हरिश्चंद्र ने अपना अंतिम बहाना दिया…
+   take 0: ratio 1.03 sim 0.96 ok
+[33/60] "हे प्रभु… क्षत्रिय तब यज्ञ के योग्य होता है… जब व
+   take 0: ratio 0.99 sim 0.94 ok
+[34/60] और वरुण… पाँचवीं बार… मान गए।
+   take 0: ratio 1.0 sim 0.92 ok
+[35/60] सोचिए… शिशु से योद्धा तक। पूरा बचपन। और हर पड़ाव प
+   take 0: ratio 0.97 sim 0.97 ok
+[36/60] जो एक बार टालता है, वह फिर टालता है… क्योंकि टालना
+   take 0: ratio 0.99 sim 0.97 ok
+[37/60] पर अब बालक… बालक नहीं था। रोहित युवा था। कवचधारी। 
+   take 0: ratio 0.94 sim 0.97 ok
+[38/60] भागवत कहता है… रोहित को अपने पिता की इच्छा का पता 
+   take 0: ratio 0.97 sim 0.99 ok
+[39/60] और उसने वही किया… जो कोई भी युवक करता। उसने अपना ध
+   take 0: ratio 0.99 sim 0.98 ok
+[40/60] प्राण बचाने के लिए।
+   take 0: ratio 0.94 sim 0.97 ok
+[41/60] अब सोचिए… पिता ने पाँच बार टाला। और अंत में… पुत्र
+   take 0: ratio 1.02 sim 0.95 ok
+[42/60] और फिर… वरुण नहीं आए।
+   take 0: ratio 1.05 sim 0.87 ok
+[43/60] उनकी जगह आया… एक रोग।
+   take 0: ratio 1.0 sim 1.0 ok
+[44/60] भागवत कहता है… वरुण ने हरिश्चंद्र को जलोदर रोग से 
+   take 0: ratio 0.96 sim 0.97 ok
+[45/60] देखिए दंड का रूप। जल के देवता… और दंड में… जल। शरी
+   take 0: ratio 0.95 sim 0.97 ok
+[46/60] जो वचन जल के देवता को दिया गया था… उसके टूटने का भ
+   take 0: ratio 1.0 sim 0.99 ok
+[47/60] टूटा हुआ वचन बाहर नहीं, भीतर बोझ बनता है।
+   take 0: ratio 1.0 sim 0.95 ok
+[48/60] यह समझने के लिए कि वरुण ने ऐसा दंड क्यों दिया… हमे
+   take 0: ratio 1.0 sim 0.97 ok
+[49/60] ऋग्वेद में वरुण के हाथ में एक पाश है… एक फंदा। और 
+   take 0: ratio 0.98 sim 0.95 ok
+[50/60] और ऋग्वेद के सातवें मंडल में… एक सुंदर सूक्त है। व
+   take 0: ratio 1.01 sim 0.92 ok
+[51/60] और जानते हैं वह सूक्त किस ऋषि का माना जाता है? वसि
+   take 0: ratio 1.0 sim 0.93 ok
+[52/60] सोचिए… जिस वंश के गुरु ने वरुण से क्षमा माँगने का 
+   take 0: ratio 1.0 sim 0.98 ok
+[53/60] जो देवता सत्य का रक्षक हो… उससे किया गया वचन, सबसे
+   take 0: ratio 1.0 sim 1.0 ok
+[54/60] एक प्रश्न बचता है। वरुण पाँच बार क्यों मान गए?
+   take 0: ratio 0.97 sim 0.96 ok
+[55/60] शायद इसलिए कि वरुण ऋत के देवता हैं… नियम के, व्यवस
+   take 0: ratio 0.98 sim 0.95 ok
+[56/60] वरुण ने नियम का सम्मान किया। पर जब नियम ख़त्म हो ग
+   take 0: ratio 0.98 sim 0.97 ok
+[57/60] और वन में… रोहित को पता चलता है कि उसके पिता बीमार
+   take 0: ratio 0.97 sim 0.96 ok
+[58/60] पर हर बार… एक ब्राह्मण उसे रोक लेता है। और कहता है
+   take 0: ratio 0.98 sim 0.99 cut off at end
+   take 1: ratio 0.98 sim 0.97 ok
+[59/60] वह ब्राह्मण… इंद्र थे। और उनके वे वचन… आज भी भारत 
+   take 0: ratio 0.99 sim 0.98 ok
+[60/60] अगला एपिसोड… यहीं जुड़ा है।
+E21 narration 390.8s
+[1/55] "जो बैठा है… उसका भाग्य भी बैठ जाता है।
+   take 0: ratio 1.0 sim 1.0 ok
+[2/55] जो खड़ा होता है… उसका भाग्य भी खड़ा होता है।
+   take 0: ratio 1.0 sim 1.0 ok
+[3/55] जो सोता है… उसका भाग्य सो जाता है।
+   take 0: ratio 1.0 sim 1.0 ok
+[4/55] और जो चलता है… उसका भाग्य भी चलता है।
+   take 0: ratio 1.0 sim 1.0 ok
+[5/55] चरैवेति… चरैवेति। चलते रहो… चलते रहो।"
+   take 0: ratio 0.74 sim 0.79 missing words
+   take 1: ratio 0.71 sim 0.8 missing words
+   !! kept best take 0 but it still has: missing words
+[6/55] यह किसी कवि का गीत नहीं। ये इंद्र के शब्द हैं… एक 
+   take 0: ratio 0.97 sim 0.97 ok
+[7/55] पिछले एपिसोड में… हरिश्चंद्र ने पाँच बार वरुण को ट
+   take 0: ratio 1.01 sim 0.97 ok
+[8/55] आज की कथा… वन में रोहित की। भागवत इसे कुछ पंक्तियो
+   take 0: ratio 0.97 sim 0.96 cut off at end
+   take 1: ratio 0.98 sim 0.97 ok
+[9/55] रोहित वन में था। अकेला।
+   take 0: ratio 0.91 sim 0.95 ok
+[10/55] राजकुमार… जिसके पास कल तक सेवक थे, महल था… आज जंगल
+   take 0: ratio 1.0 sim 0.96 ok
+[11/55] सोचिए उस युवक का मन। गुस्सा? हाँ। डर? हाँ। पर इन स
+   take 0: ratio 0.97 sim 0.98 ok
+[12/55] सबसे कठिन वन बाहर नहीं होता… वह मन के भीतर उगता है
+   take 0: ratio 0.99 sim 0.98 ok
+[13/55] और फिर… वन में एक समाचार पहुँचा।
+   take 0: ratio 0.9 sim 0.95 ok
+[14/55] "तुम्हारे पिता… वरुण के शाप से… जलोदर रोग से पीड़ि
+   take 0: ratio 1.0 sim 0.96 ok
+[15/55] और रोहित… जो अपने प्राण बचाने भागा था… उसने निर्णय
+   take 0: ratio 1.0 sim 0.98 ok
+[16/55] अब ठहरिए।
+   take 0: ratio 1.0 sim 0.67 does not match
+   take 1: ratio 1.0 sim 0.78 ok
+[17/55] उसका पिता वही था… जिसने उसकी बलि का वचन दिया था। औ
+   take 0: ratio 0.98 sim 0.97 ok
+[18/55] आप होते रोहित… तो क्या लौटते?
+   take 0: ratio 1.0 sim 0.96 ok
+[19/55] रोहित नगर की ओर चला। और रास्ते में मिला… एक ब्राह्
+   take 0: ratio 0.96 sim 0.96 cut off at end
+   take 1: ratio 0.98 sim 0.97 ok
+[20/55] भागवत कहता है… वह ब्राह्मण के वेश में स्वयं इंद्र 
+   take 0: ratio 1.02 sim 0.95 ok
+[21/55] और इंद्र ने कहा… "मत लौटो। लौटोगे तो तुम्हारी बलि 
+   take 0: ratio 0.95 sim 0.95 ok
+[22/55] रोहित रुक गया। एक वर्ष और वन में रहा।
+   take 0: ratio 0.97 sim 0.96 ok
+[23/55] वर्ष बीता। रोहित फिर लौटने लगा। और फिर… वही ब्राह्
+   take 0: ratio 0.93 sim 0.93 ok
+[24/55] भागवत कहता है… ऐसा हर वर्ष हुआ। पाँच वर्ष तक।
+   take 0: ratio 0.98 sim 0.99 ok
+[25/55] अब ऐतरेय ब्राह्मण की ओर चलते हैं। क्योंकि वहाँ इंद
+   take 0: ratio 0.96 sim 0.94 ok
+[26/55] एक श्लोक का भाव ऐसा है…
+   take 0: ratio 1.05 sim 0.98 ok
+[27/55] "जो बैठा रहता है… उसका भाग्य भी बैठा रहता है। जो ख
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1331, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1386, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1432, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1381, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1141, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1085, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1520, in connect
+    super().connect()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 1051, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/socket.py", line 868, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.13/socket.py", line 853, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/YTSKILL/series/surya-vamsha/produce.py", line 68, in <module>
+    {"audio": audio, "images": images, "build": build}[step](eps)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/produce.py", line 33, in audio
+    t = er.render(md, os.path.join(HERE, "audio", f"ep{ep:02d}.mp3"))
+  File "/home/user/YTSKILL/series/surya-vamsha/eleven_render.py", line 204, in render
+    a = tidy(decode(choose(val, prev, nxt, takes, qa)))
+                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/YTSKILL/series/surya-vamsha/eleven_render.py", line 176, in choose
+    p = tts(text, prev, nxt, take)
+  File "/home/user/YTSKILL/series/surya-vamsha/eleven_render.py", line 115, in tts
+    with urllib.request.urlopen(req, timeout=180) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1379, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 1334, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 111] Connection refused>
